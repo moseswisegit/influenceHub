@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 font-display">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-white cursor-pointer">arrow_back_ios</span>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Campaign Analytics</h2>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center rounded-full p-2 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-white">calendar_today</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Content Container -->
+<main class="max-w-md mx-auto pb-24">
+<!-- Summary Stats Grid -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-slate-100 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Reach</p>
+<p class="text-[#0d131b] dark:text-white text-xl font-bold leading-tight">124.5k</p>
+<div class="flex items-center gap-1 text-[#07883b] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12.5%</span>
+</div>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-slate-100 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Engagement</p>
+<p class="text-[#0d131b] dark:text-white text-xl font-bold leading-tight">8.2k</p>
+<div class="flex items-center gap-1 text-[#07883b] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+4.2%</span>
+</div>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 shadow-sm border border-slate-100 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Clicks</p>
+<p class="text-[#0d131b] dark:text-white text-xl font-bold leading-tight">1.4k</p>
+<div class="flex items-center gap-1 text-[#07883b] text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+0.8%</span>
+</div>
+</div>
+</div>
+<!-- Performance Chart Section -->
+<div class="px-4 py-2">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-5 shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-[#0d131b] dark:text-white text-base font-bold">Daily Engagement</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-slate-500 dark:text-slate-400 text-sm">Last 30 Days</span>
+<span class="text-[#07883b] text-sm font-bold">+15.2%</span>
+</div>
+</div>
+<p class="text-[#136dec] text-2xl font-black">8,240</p>
+</div>
+<div class="h-[180px] w-full mt-4">
+<svg fill="none" height="150" preserveaspectratio="none" viewbox="0 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#136dec" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#136dec" stop-opacity="0.2"></stop>
+<stop offset="1" stop-color="#136dec" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-between mt-4 px-1">
+<p class="text-slate-400 text-[11px] font-bold">JUN 01</p>
+<p class="text-slate-400 text-[11px] font-bold">JUN 10</p>
+<p class="text-slate-400 text-[11px] font-bold">JUN 20</p>
+<p class="text-slate-400 text-[11px] font-bold">JUN 30</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Header -->
+<div class="flex items-center justify-between px-4 pb-2 pt-6">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Top Performing Creators</h3>
+<button class="text-[#136dec] text-sm font-bold">View All</button>
+</div>
+<!-- Creators List -->
+<div class="px-4 space-y-3">
+<!-- Creator Card 1 -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a female digital creator" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrS6-5nvFWNRwC_Ir_yZwE_aLJW9X-o5udrmo2XCSCrSAS3uX1CPmzRuByNmQwQ7z8KwPdTlIuMzgySLBEuD7SkTNiiY1ZcUYimTR30V5x_LmA4FrKWOAZ6i_CFC5B1J4BskpQnVlRjGhSgWzYROpA6I1vkjh2h00qqMUzp_w85CZaGU-I_q141m3qOBdzeeS2sCLn9oG5qnG2JS4mBLBU3TKCxl6kgwbLzY9KX2Ljk5WVxMkjhD5DTWhLu3CyR34ETrK8DiwX4ZU"/>
+<div>
+<p class="text-[#0d131b] dark:text-white font-bold text-sm">Sarah Jenkins</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">@sarahcreate • 45k subs</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[#136dec] font-black text-sm">4.8% ER</p>
+<p class="text-slate-400 text-[10px] font-medium">TOP ROI</p>
+</div>
+</div>
+<!-- Creator Card 2 -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a male digital creator" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw7gnsffRLhc-WL9DQjTDFxhB_oGlkzoj0RE73KfKDZsZMTBsfXfwqVN8talTaHdc59S45IHFFC0lMpcwGO359mQMpd34WF5IT1xiF78b6mgqXMtUPSXk5VWpf1m0bVa5SL-MGj-tc4FrMSSDsQiV68j5xsH7ZjuHzv2077bihLY4BHZGmgfrgO4-kTXBGVxroqwqUH5FJXmApg_yWYE-Udgxp46rHOfkJLxEK5-KzygoJ38ZiQsa7DFF_lNOdoHHJX0KjOT4m1Ew"/>
+<div>
+<p class="text-[#0d131b] dark:text-white font-bold text-sm">Marcus Chen</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">@marcus_vlogs • 120k subs</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[#136dec] font-black text-sm">3.2% ER</p>
+<p class="text-slate-400 text-[10px] font-medium">HIGH REACH</p>
+</div>
+</div>
+<!-- Creator Card 3 -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a young creator" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJS4NWv-FDgIDo8r6P-682NnjurG-n07aW_nmPHln8pVi6aaI_jyJKkvhTRoacRFberL_Q31hamaADk87gwHQAzLGrbA7jAbhKOb06GVZLiWvHbllKMWRSH88z6KC1pf5yU5uvrKq3a6LaNsuwNUasj7O5gNTxQw1ITGnnlCZLWmBq_4-0jbWtago__aNWZuKqJ9WVW7CcLAAD344FNDzndp0ji9gRIYEt6WFfge3TqG9uTVwDVBo7QQQuDv7vTci-mxnzZjpGINE"/>
+<div>
+<p class="text-[#0d131b] dark:text-white font-bold text-sm">Elena Rodriguez</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">@elena_style • 82k subs</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[#136dec] font-black text-sm">5.1% ER</p>
+<p class="text-slate-400 text-[10px] font-medium">BEST ENGAGEMENT</p>
+</div>
+</div>
+</div>
+<!-- Detailed Breakdown -->
+<div class="px-4 mt-8">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Metric Breakdown</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">mouse</span>
+</div>
+<div>
+<p class="text-sm font-bold">CTR (Click-Through Rate)</p>
+<p class="text-xs text-slate-500">Average across all channels</p>
+</div>
+</div>
+<p class="font-bold text-sm">2.4%</p>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-green-600">shopping_cart</span>
+</div>
+<div>
+<p class="text-sm font-bold">Conversion Rate</p>
+<p class="text-xs text-slate-500">Direct attribution sales</p>
+</div>
+</div>
+<p class="font-bold text-sm">1.8%</p>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-600">monetization_on</span>
+</div>
+<div>
+<p class="text-sm font-bold">Cost per Click</p>
+<p class="text-xs text-slate-500">Blended CPC average</p>
+</div>
+</div>
+<p class="font-bold text-sm">$0.42</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-background-dark/95 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 pb-6 pt-2">
+<div class="max-w-md mx-auto flex justify-around items-center">
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Campaigns</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-[#136dec]">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Analytics</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Creators</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Settings</span>
+</div>
+</div>
+</nav>
+</body></html>

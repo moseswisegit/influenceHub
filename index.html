@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfluenceHub - Visualiseur de Maquettes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        .maquette-card {
+            transition: all 0.3s ease;
+        }
+
+        .maquette-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .maquette-card img {
+            transition: transform 0.3s ease;
+        }
+
+        .maquette-card:hover img {
+            transform: scale(1.05);
+        }
+
+        iframe {
+            border: none;
+            width: 100%;
+            height: 100%;
+        }
+
+        .profile-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-admin {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .badge-pme {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .badge-influenceur {
+            background: #fce7f3;
+            color: #9f1239;
+        }
+
+        .badge-commun {
+            background: #e5e7eb;
+            color: #374151;
+        }
+
+        /* Styles pour la modal mobile */
+        #maquetteModal iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            transform-origin: top left;
+        }
+
+        @media (max-width: 640px) {
+            #maquetteModal .bg-gray-800 {
+                padding: 0.5rem;
+            }
+
+            #maquetteModal .bg-white {
+                width: 100vw !important;
+                height: 100vh !important;
+                max-width: 100vw !important;
+                max-height: 100vh !important;
+                border-radius: 0 !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">InfluenceHub</h1>
+                    <p class="text-sm text-gray-500">Visualiseur de Maquettes & Analyse</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="#analyse"
+                        class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium">
+                        Analyse
+                    </a>
+                    <a href="CAHIER DE CHARGES.docx" download
+                        class="px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors text-sm font-medium flex items-center gap-2">
+                        <span class="material-symbols-outlined text-lg">download</span>
+                        Cahier des Charges
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filters -->
+    <div class="bg-white border-b sticky top-16 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center gap-4 flex-wrap">
+                <span class="text-sm font-medium text-gray-700">Filtrer par profil :</span>
+                <button onclick="filterMaquettes('all')"
+                    class="filter-btn active px-4 py-2 rounded-lg text-sm font-medium transition-colors bg-blue-600 text-white">
+                    Toutes
+                </button>
+                <button onclick="filterMaquettes('admin')"
+                    class="filter-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">
+                    <span class="material-symbols-outlined text-lg align-middle mr-1">admin_panel_settings</span>
+                    Administrateur
+                </button>
+                <button onclick="filterMaquettes('pme')"
+                    class="filter-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">
+                    <span class="material-symbols-outlined text-lg align-middle mr-1">business</span>
+                    PME
+                </button>
+                <button onclick="filterMaquettes('influenceur')"
+                    class="filter-btn px-4 py-2 rounded-lg text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">
+                    <span class="material-symbols-outlined text-lg align-middle mr-1">star</span>
+                    Influenceur
+                </button>
+                <div class="ml-auto flex items-center gap-2">
+                    <select id="sortSelect" onchange="sortMaquettes()"
+                        class="px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+                        <option value="order">Ordre logique</option>
+                        <option value="name">Nom (A-Z)</option>
+                        <option value="category">Catégorie</option>
+                    </select>
+                    <input type="text" id="searchInput" placeholder="Rechercher une maquette..."
+                        class="px-4 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Maquettes Grid -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-6 flex items-center justify-between">
+            <div>
+                <h2 class="text-2xl font-bold text-gray-900">Maquettes Disponibles</h2>
+                <p class="text-sm text-gray-500 mt-1" id="maquettesCount">Chargement...</p>
+            </div>
+            <div class="hidden md:flex items-center gap-2 text-sm text-gray-500">
+                <span class="material-symbols-outlined text-lg">info</span>
+                <span>Cliquez sur une maquette pour la visualiser</span>
+            </div>
+        </div>
+        <div id="maquettesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Les maquettes seront chargées dynamiquement -->
+            <div class="col-span-full text-center py-12">
+                <div class="animate-pulse">
+                    <div class="inline-block w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full mb-4">
+                    </div>
+                    <p class="text-gray-500">Chargement des maquettes...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal pour afficher la maquette en format mobile -->
+    <div id="maquetteModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="w-full h-full flex items-center justify-center p-4">
+            <div class="bg-gray-800 rounded-3xl shadow-2xl flex flex-col items-center p-4 max-h-[95vh]">
+                <!-- Barre de statut du téléphone -->
+                <div class="w-full flex items-center justify-between px-6 py-2 mb-2">
+                    <div class="flex items-center gap-1">
+                        <div class="w-1 h-1 bg-white rounded-full"></div>
+                        <div class="w-1 h-1 bg-white rounded-full"></div>
+                        <div class="w-1 h-1 bg-white rounded-full"></div>
+                    </div>
+                    <div class="text-white text-xs font-medium">9:41</div>
+                    <div class="flex items-center gap-1">
+                        <span class="text-white text-xs">100%</span>
+                        <div class="w-6 h-3 border border-white rounded-sm">
+                            <div class="w-full h-full bg-white rounded-sm"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conteneur du téléphone -->
+                <div class="bg-black rounded-[2.5rem] p-2 shadow-2xl">
+                    <div class="bg-white rounded-[2rem] overflow-hidden"
+                        style="width: 375px; height: 812px; max-width: 90vw; max-height: 90vh;">
+                        <div class="flex items-center justify-between p-4 border-b bg-white sticky top-0 z-10">
+                            <h2 id="modalTitle" class="text-lg font-bold text-gray-900 truncate flex-1"></h2>
+                            <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700 ml-2">
+                                <span class="material-symbols-outlined text-2xl">close</span>
+                            </button>
+                        </div>
+                        <div class="relative" style="height: calc(100% - 73px);">
+                            <iframe id="maquetteFrame" src="" class="w-full h-full border-0"
+                                style="transform: scale(1);"></iframe>
+                            <div id="loadingIndicator"
+                                class="absolute inset-0 bg-white flex items-center justify-center hidden">
+                                <div class="text-center">
+                                    <div
+                                        class="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4">
+                                    </div>
+                                    <p class="text-gray-600">Chargement de la maquette...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <p class="text-white text-xs mt-4 text-center">Maquette affichée en format mobile</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Analyse -->
+    <section id="analyse" class="bg-white border-t mt-16 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8">Analyse des Fonctionnalités Manquantes</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Profil Administrateur -->
+                <div class="bg-yellow-50 border-2 border-yellow-200 rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="material-symbols-outlined text-3xl text-yellow-600">admin_panel_settings</span>
+                        <h3 class="text-xl font-bold text-yellow-900">Administrateur</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-green-50 rounded p-3 border border-green-200">
+                            <p class="font-semibold text-sm text-green-800 mb-2">✓ Toutes les fonctionnalités présentes
+                                :</p>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>Tableau de bord administrateur</li>
+                                <li>Gestion des utilisateurs (CRUD complet)</li>
+                                <li>Modération des contenus</li>
+                                <li>Gestion des signalements</li>
+                                <li>Statistiques globales de la plateforme</li>
+                                <li>Gestion des abonnements et tarifs</li>
+                                <li>Configuration système</li>
+                                <li>Logs et audit trail</li>
+                                <li>Gestion des rôles et permissions</li>
+                                <li>Support client avancé</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profil PME -->
+                <div class="bg-blue-50 border-2 border-blue-200 rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="material-symbols-outlined text-3xl text-blue-600">business</span>
+                        <h3 class="text-xl font-bold text-blue-900">PME</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-green-50 rounded p-3 border border-green-200">
+                            <p class="font-semibold text-sm text-green-800 mb-2">✓ Nouvelles fonctionnalités ajoutées :
+                            </p>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>Gestion des budgets détaillée</li>
+                                <li>Rapports d'analyse avancés</li>
+                                <li>Export de données (CSV, PDF)</li>
+                                <li>Intégrations API</li>
+                                <li>Gestion des factures récurrentes</li>
+                                <li>Workflow d'approbation multi-niveaux</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 rounded p-3 border border-green-200">
+                            <p class="font-semibold text-sm text-green-800 mb-2">✓ Présent :</p>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>Tableau de bord PME</li>
+                                <li>Création de campagnes</li>
+                                <li>Gestion des candidatures</li>
+                                <li>Messagerie</li>
+                                <li>Gestion d'équipe</li>
+                                <li>Analytics & performance</li>
+                                <li>Facturation & historique</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profil Influenceur -->
+                <div class="bg-pink-50 border-2 border-pink-200 rounded-lg p-6">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="material-symbols-outlined text-3xl text-pink-600">star</span>
+                        <h3 class="text-xl font-bold text-pink-900">Influenceur</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-green-50 rounded p-3 border border-green-200">
+                            <p class="font-semibold text-sm text-green-800 mb-2">✓ Nouvelles fonctionnalités ajoutées :
+                            </p>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>Gestion de portfolio avancée</li>
+                                <li>Calendrier de publications</li>
+                                <li>Intégration avec réseaux sociaux (auto-posting)</li>
+                                <li>Gestion des tarifs personnalisés</li>
+                                <li>Statistiques détaillées par réseau</li>
+                                <li>Gestion des contrats récurrents</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 rounded p-3 border border-green-200">
+                            <p class="font-semibold text-sm text-green-800 mb-2">✓ Présent :</p>
+                            <ul class="text-sm text-green-700 space-y-1">
+                                <li>Tableau de bord influenceur</li>
+                                <li>Exploration de campagnes</li>
+                                <li>Détails du brief mission</li>
+                                <li>Revenus & paiements</li>
+                                <li>Analytics & performance</li>
+                                <li>Profil public</li>
+                                <li>Portfolio public</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statut du projet -->
+            <div class="mt-8 bg-green-50 rounded-lg p-6 border-2 border-green-200">
+                <h3 class="text-xl font-bold text-green-900 mb-4 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-green-600">check_circle</span>
+                    Statut du Projet
+                </h3>
+                <div class="space-y-3 text-gray-700">
+                    <div class="bg-white rounded-lg p-4 border border-green-200">
+                        <p class="font-semibold text-green-800 mb-2">✅ Toutes les fonctionnalités manquantes ont été
+                            créées !</p>
+                        <ul class="text-sm space-y-1">
+                            <li class="flex items-start gap-2">
+                                <span class="material-symbols-outlined text-green-600 text-sm mt-0.5">check</span>
+                                <span><strong>Administrateur :</strong> 10 maquettes créées (tableau de bord, gestion
+                                    utilisateurs, modération, signalements, statistiques, abonnements, configuration,
+                                    logs, rôles, support)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="material-symbols-outlined text-green-600 text-sm mt-0.5">check</span>
+                                <span><strong>PME :</strong> 6 nouvelles maquettes créées (budgets, rapports, export,
+                                    API, factures, workflow)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="material-symbols-outlined text-green-600 text-sm mt-0.5">check</span>
+                                <span><strong>Influenceur :</strong> 6 nouvelles maquettes créées (portfolio avancé,
+                                    calendrier, intégrations, tarifs, stats réseau, contrats)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 border border-green-200">
+                        <p class="text-sm font-semibold text-gray-800 mb-2">📊 Statistiques :</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>Total de maquettes : <strong>79 maquettes</strong> (61 existantes + 18 nouvelles)</li>
+                            <li>Maquettes Administrateur : <strong>10</strong></li>
+                            <li>Maquettes PME : <strong>~26</strong></li>
+                            <li>Maquettes Influenceur : <strong>~21</strong></li>
+                            <li>Maquettes Communes : <strong>~22</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Charger les scripts dans le bon ordre avec gestion d'erreur -->
+    <script>
+        // Fonction pour charger un script de manière synchrone
+        function loadScript(src, callback) {
+            const script = document.createElement('script');
+            script.src = src;
+            script.onload = callback;
+            script.onerror = function () {
+                console.error('Erreur de chargement de', src);
+                const grid = document.getElementById('maquettesGrid');
+                if (grid) {
+                    grid.innerHTML =
+                        '<div class="col-span-full text-center py-12 text-red-500">' +
+                        '<span class="material-symbols-outlined text-4xl mb-2 block">error</span>' +
+                        '<h3 class="text-xl font-bold mb-2">Erreur de chargement</h3>' +
+                        'Impossible de charger <code class="bg-gray-100 px-2 py-1 rounded">' + src + '</code><br>' +
+                        'Vérifiez que le fichier existe dans le même dossier que index.html.</div>';
+                }
+            };
+            document.head.appendChild(script);
+        }
+
+        // Charger maquettes-data.js puis app.js
+        loadScript('maquettes-data.js', function () {
+            console.log('✓ maquettes-data.js chargé');
+            if (typeof maquettes !== 'undefined') {
+                console.log('✓', maquettes.length, 'maquettes disponibles');
+            } else {
+                console.error('❌ La variable maquettes n\'est pas définie après le chargement');
+            }
+            // Charger app.js après maquettes-data.js
+            loadScript('app.js', function () {
+                console.log('✓ app.js chargé');
+            });
+        });
+    </script>
+</body>
+
+</html>

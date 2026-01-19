@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Académie &amp; Conseils - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-50 min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-slate-50">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Académie &amp; Conseils</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-[#0d131b] dark:text-slate-50">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</div>
+<main class="max-w-md mx-auto pb-24">
+<!-- Search Bar Section -->
+<div class="px-4 py-4">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-[#4c6c9a] flex border-none bg-white dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl" data-icon="MagnifyingGlass">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-[#0d131b] dark:text-slate-50 focus:outline-0 focus:ring-0 border-none bg-white dark:bg-slate-800 h-full placeholder:text-[#4c6c9a] px-4 pl-2 text-base font-normal" placeholder="Rechercher une formation..." value=""/>
+</div>
+</label>
+</div>
+<!-- Horizontal Chips Filter -->
+<div class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar">
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-5 shadow-sm">
+<p class="text-white text-sm font-semibold">Tous</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-gray-100 dark:border-gray-700 px-5">
+<p class="text-[#0d131b] dark:text-slate-300 text-sm font-medium">Engagement</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-gray-100 dark:border-gray-700 px-5">
+<p class="text-[#0d131b] dark:text-slate-300 text-sm font-medium">Photographie</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-gray-100 dark:border-gray-700 px-5">
+<p class="text-[#0d131b] dark:text-slate-300 text-sm font-medium">Négociation</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-gray-100 dark:border-gray-700 px-5">
+<p class="text-[#0d131b] dark:text-slate-300 text-sm font-medium">Stratégie</p>
+</div>
+</div>
+<!-- Section Hero: Featured Content -->
+<div class="mt-4">
+<h3 class="text-[#0d131b] dark:text-slate-50 text-xl font-extrabold leading-tight tracking-[-0.015em] px-4 pb-3">À la une</h3>
+<div class="px-4">
+<div class="relative overflow-hidden rounded-2xl aspect-[16/9] group shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Professional working on brand strategy at a desk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDZ1NCFJiGMnUKUO8ce_Zqn1JrmEjeTaDo3kTIxiXcxrO_HT3uOK1ldRdVarGYOY-kTMTUX59ejpJtr0GyKVqaftfVegnq9e23cIZnut0S_Hs4YTPM_KemHMIM-QwzQLIXFdBxE0n6aJJyvuKrAPOpmiwoliDt__G4xJ6Ide-k8dywmmEatiwHXedeOBbp-8AN-2ohh-OqRendErvc9N9qLDSrIhul6XWmdkR-Pfqp6G03kgm-rjEa4ueIwgRePzkmXMmLZxqxcdmQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-5 w-full">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-primary text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded">Nouveau</span>
+<span class="text-white/80 text-xs font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span> 15 min
+                            </span>
+</div>
+<h4 class="text-white text-xl font-bold mb-2">Maîtriser l'art de la négociation</h4>
+<p class="text-white/70 text-sm line-clamp-2">Comment fixer vos tarifs et signer des contrats avec de grandes marques internationales.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Learning List -->
+<div class="mt-8 px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-[#0d131b] dark:text-slate-50 text-lg font-bold">Conseils récents</h3>
+<button class="text-primary text-sm font-bold">Voir tout</button>
+</div>
+<!-- Card 1 -->
+<div class="mb-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-white dark:bg-slate-900 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Modern photography equipment on a white background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPK6NEKsk8y2tGjrKZ0cJcZJFAlEIiL8viflnXC3cIj5HCeD8o7YJUZjhlSIKwFvF63l5MKMM0sgSAoh2FOLVocFjB5cgfbgfsKpVLWsPIHv5H4ZFrKdMLAJezABHm6GOOaxVCaJFHn2VRLlZ6Twv-0iZhNETZdOtt3axjS5x0bEGVR52nVbIuIozQJvSjVM2C5AaFgFZ8lxXasTLzWcA9bCnDGTQyuVxNx31s1rRi3lzpUzrSkwp0np8Hu9ujp_rOL15d7JwVGO4");'>
+<div class="p-3">
+<span class="bg-black/50 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-lg flex items-center w-fit gap-1">
+<span class="material-symbols-outlined text-[14px]">photo_camera</span> PHOTOGRAPHIE
+                            </span>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 py-4 px-4">
+<p class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">L'éclairage parfait à petit budget</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal">Optimisez votre setup sans dépenser des fortunes.</p>
+<div class="flex items-center gap-2 mt-1">
+<div class="w-full h-1 bg-gray-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[45%]"></div>
+</div>
+<span class="text-[10px] text-primary font-bold">45%</span>
+</div>
+</div>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold shadow-sm active:scale-95 transition-transform">
+<span class="truncate">Reprendre</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="mb-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-white dark:bg-slate-900 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Smartphone screen showing social media metrics" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBh5mOWJ1l_IB74IgUNLmOL5bZA3bssN3N8PL_dylXGhvg-LKshP-mEcsnI3iaGZvWMg2DCkJJCNUQjjcGKvEnZgnZ2Ie5dSkYvMx1qg4iQsWP5vhSPEaP5wYU5x5iTSssVoNiYmtnob_gar8upGaZvfdxZKuXrgxLuMjB4mEtlvsg5k2t0gkKorzmbp3wa8dxB--T-AVhNvw5PQp4Y6F7DaXc4rpXuE0LSBOQXYQzsf2GpoWwNhcLpZVJ0HUo6d4X04wK4lEN5rc");'>
+<div class="p-3">
+<span class="bg-black/50 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-lg flex items-center w-fit gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> ENGAGEMENT
+                            </span>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 py-4 px-4">
+<p class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">Algorithme 2024 : Le Guide</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal">Boostez votre visibilité organique en 5 étapes clés.</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-xs font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">play_circle</span> Vidéo • 8 min
+                                </p>
+</div>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary/10 text-primary text-sm font-bold hover:bg-primary/20 active:scale-95 transition-transform">
+<span class="truncate">Regarder</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="mb-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 bg-white dark:bg-slate-900 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Close up of a signed business contract" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5QgXYwO_X-wP-xRLktm2_KlMQuw_JVfJyFx7fEm6zDjuxyJJuBHGnhoCZjpdBvvuCALTlBx-wpa2uWafKuz-rNS88UwivBSy6ajNgjbeRd8E1jszxqLZNoJljDyGJ9STmZpj9KMXZjIz1qvyGEsZgep4rxMzBbXmKZuXJK89s8eWwnlTf65ZLZlMMdRvTT1m1g_QE8q3VzQ2krMhf8cCjR-1FXs-yfJrZFraKZVQFPkh8RBZB-bBVgZ6LjallcgTdFUzs2Rfa0Ys");'>
+<div class="p-3">
+<span class="bg-black/50 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-lg flex items-center w-fit gap-1">
+<span class="material-symbols-outlined text-[14px]">description</span> CONTRATS
+                            </span>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 py-4 px-4">
+<p class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">Lecture de contrat : Les pièges</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal">Ne signez rien avant d'avoir lu ces 3 clauses critiques.</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-xs font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">menu_book</span> Article • 12 min
+                                </p>
+</div>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary/10 text-primary text-sm font-bold hover:bg-primary/20 active:scale-95 transition-transform">
+<span class="truncate">Lire</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-xl border-t border-gray-100 dark:border-gray-800 max-w-md mx-auto">
+<div class="flex items-center justify-around py-3">
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[#4c6c9a] dark:text-slate-400">home</span>
+<span class="text-[10px] text-[#4c6c9a] dark:text-slate-400 font-medium">Accueil</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-primary">school</span>
+<span class="text-[10px] text-primary font-bold">Académie</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[#4c6c9a] dark:text-slate-400">campaign</span>
+<span class="text-[10px] text-[#4c6c9a] dark:text-slate-400 font-medium">Campagnes</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-[#4c6c9a] dark:text-slate-400">person</span>
+<span class="text-[10px] text-[#4c6c9a] dark:text-slate-400 font-medium">Profil</span>
+</div>
+</div>
+<div class="h-6 w-full flex justify-center items-end pb-1">
+<div class="w-32 h-1 bg-gray-200 dark:bg-gray-700 rounded-full"></div>
+</div>
+</div>
+</body></html>

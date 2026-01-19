@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "accent": "#007AFF",
+                        "star": "#FFCC00",
+                        "background": "#FFFFFF",
+                        "surface": "#F2F2F7",
+                        "border-light": "#E5E5EA",
+                    },
+                    fontFamily: {
+                        "sans": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "ios": "12px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #FFFFFF;
+            color: #000000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .filled-star {
+            font-variation-settings: 'FILL' 1;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col text-black">
+<header class="sticky top-0 z-20 flex items-center bg-white/80 backdrop-blur-xl px-4 py-3 border-b border-gray-100">
+<button class="flex items-center text-accent">
+<span class="material-symbols-outlined text-[22px]">arrow_back_ios</span>
+<span class="text-[17px] -ml-1">Retour</span>
+</button>
+<h1 class="text-[17px] font-bold flex-1 text-center mr-16">Évaluation</h1>
+</header>
+<main class="flex-1 overflow-y-auto pb-40">
+<div class="px-6 pt-8 pb-6 flex flex-col items-center text-center">
+<div class="relative mb-4">
+<div class="size-24 rounded-full bg-surface flex items-center justify-center border border-border-light shadow-sm overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-gray-400">account_circle</span>
+</div>
+<div class="absolute bottom-1 right-1 size-6 bg-green-500 border-2 border-white rounded-full"></div>
+</div>
+<h2 class="text-2xl font-extrabold tracking-tight">Inspiration Home Deco</h2>
+<p class="text-gray-500 text-sm font-medium mt-1">Collaboration terminée le 12 Oct.</p>
+</div>
+<section class="px-6 mb-8">
+<h3 class="text-[15px] font-bold text-gray-400 uppercase tracking-wider mb-4">Critères de réussite</h3>
+<div class="bg-surface rounded-2xl overflow-hidden divide-y divide-border-light">
+<div class="flex items-center justify-between p-4 bg-white">
+<span class="text-base font-semibold">Communication</span>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined text-gray-200 text-[22px]">star</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-white">
+<span class="text-base font-semibold">Qualité du contenu</span>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-white">
+<span class="text-base font-semibold">Respect des délais</span>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+<span class="material-symbols-outlined filled-star text-star text-[22px]">star</span>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 mb-8">
+<h3 class="text-[15px] font-bold text-gray-400 uppercase tracking-wider mb-4">Votre avis</h3>
+<textarea class="w-full bg-white border border-border-light rounded-2xl p-4 text-black text-base focus:border-accent focus:ring-1 focus:ring-accent/20 outline-none min-h-[140px] shadow-sm placeholder:text-gray-400" placeholder="Racontez comment s'est déroulée la collaboration..."></textarea>
+</section>
+<section class="px-6 mb-12">
+<h3 class="text-[15px] font-bold text-gray-400 uppercase tracking-wider mb-4">Distinctions attribuées</h3>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<div class="flex flex-col items-center gap-2 min-w-[100px] p-4 rounded-2xl bg-white border border-border-light shadow-sm">
+<div class="size-12 rounded-full bg-yellow-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-yellow-600 text-2xl filled-star">emoji_events</span>
+</div>
+<span class="text-[11px] font-bold text-gray-700 text-center uppercase tracking-tight">Top<br/>Performer</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[100px] p-4 rounded-2xl bg-white border border-border-light shadow-sm">
+<div class="size-12 rounded-full bg-green-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-green-600 text-2xl">verified</span>
+</div>
+<span class="text-[11px] font-bold text-gray-700 text-center uppercase tracking-tight">Reliable<br/>Payer</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[100px] p-4 rounded-2xl bg-white border border-border-light shadow-sm border-accent/20 ring-1 ring-accent/10">
+<div class="size-12 rounded-full bg-blue-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-accent text-2xl">bolt</span>
+</div>
+<span class="text-[11px] font-bold text-gray-700 text-center uppercase tracking-tight">Hyper<br/>Réactif</span>
+</div>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 px-6 pt-4 pb-10 bg-white/90 backdrop-blur-xl border-t border-gray-100 flex flex-col gap-3">
+<button class="w-full bg-black text-white py-4 rounded-2xl font-bold text-[17px] active:scale-[0.98] transition-all shadow-lg">
+            Soumettre l'évaluation
+        </button>
+<button class="w-full bg-white text-gray-500 py-3 rounded-2xl font-semibold text-sm border border-gray-200 active:bg-gray-50 transition-colors">
+            Terminer le projet
+        </button>
+</footer>
+
+</body></html>

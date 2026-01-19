@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Vérification de Compte - InfluenceHub</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d131b] dark:text-white min-h-screen">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Vérification de Compte</h2>
+<div class="size-10"></div> <!-- Spacer for balance -->
+</div>
+</div>
+<div class="max-w-md mx-auto px-4 pb-24">
+<!-- Progress Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-6">
+<div class="h-2 w-8 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+</div>
+<!-- Header Section -->
+<div class="pt-2">
+<h2 class="text-[28px] font-bold leading-tight pb-3">Vérifiez votre identité</h2>
+<p class="text-base font-normal leading-relaxed text-slate-600 dark:text-slate-400">
+                Obtenez votre badge 'Vérifié' pour renforcer votre crédibilité auprès des marques et débloquer des campagnes premium.
+            </p>
+</div>
+<!-- Badge Preview Card -->
+<div class="mt-6 p-4 rounded-xl bg-primary/5 border border-primary/10 flex items-center gap-4">
+<div class="size-14 rounded-full bg-slate-200 overflow-hidden shrink-0">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="User profile avatar close up photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHsK3WI7nnqUWOmlUpS6ZEQvZoGiZiJOSbSZwVhPBTfIldZ8z7r25xQbEI-UeAvRjxk57yyb0yGQ_B8NAKTxIGyKS4fzgDp-lK4gg_8DtdpGC0jM_Du4yVTAuC1gdKXzYENuOND-tXXlOmJvDK5VaFudvVxJFbtMjqkcEzqRoAefpl0p2FGcJeN0Km9ojh8UEg9ubXyu0Mjhi202WGNxLGn9hdeNjW06RKNCno_GslNRVfta7hGucbewX75kWlB-wjNutasBx_d8I"/>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-bold">Sophie Martin</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">verified</span>
+</div>
+<p class="text-xs text-slate-500">Aperçu de votre futur profil</p>
+</div>
+</div>
+<!-- Section Selection -->
+<div class="mt-8">
+<h3 class="text-lg font-bold leading-tight tracking-[-0.015em] pb-4">Type de compte</h3>
+<div class="grid grid-cols-1 gap-3">
+<!-- Option 1: Individual -->
+<label class="relative flex items-center p-4 rounded-xl border-2 border-primary bg-white dark:bg-slate-900 cursor-pointer shadow-sm">
+<input checked="" class="hidden" name="account_type" type="radio"/>
+<div class="flex size-12 items-center justify-center rounded-lg bg-primary/10 text-primary mr-4">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex-1">
+<p class="font-bold">Individuel</p>
+<p class="text-sm text-slate-500">ID, Passeport ou Permis</p>
+</div>
+<div class="size-6 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="size-3 rounded-full bg-primary"></div>
+</div>
+</label>
+<!-- Option 2: Business -->
+<label class="relative flex items-center p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer hover:border-primary/50 transition-colors">
+<input class="hidden" name="account_type" type="radio"/>
+<div class="flex size-12 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 mr-4">
+<span class="material-symbols-outlined">business</span>
+</div>
+<div class="flex-1">
+<p class="font-bold">Entreprise</p>
+<p class="text-sm text-slate-500">Extrait Kbis ou SIRET</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-200 dark:border-slate-800"></div>
+</label>
+</div>
+</div>
+<!-- Document Upload Section -->
+<div class="mt-10">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-lg font-bold leading-tight">Pièce d'identité</h3>
+<span class="text-primary text-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">info</span>
+                    Conseils
+                </span>
+</div>
+<div class="space-y-4">
+<!-- Upload Front -->
+<div class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 bg-white dark:bg-slate-900/50 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors cursor-pointer group">
+<div class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">add_a_photo</span>
+</div>
+<p class="font-bold text-sm">Recto du document</p>
+<p class="text-xs text-slate-400 mt-1">JPG, PNG ou PDF (max. 5Mo)</p>
+</div>
+<!-- Upload Back -->
+<div class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 bg-white dark:bg-slate-900/50 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors cursor-pointer group">
+<div class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">add_a_photo</span>
+</div>
+<p class="font-bold text-sm">Verso du document</p>
+<p class="text-xs text-slate-400 mt-1">Facultatif selon le document</p>
+</div>
+</div>
+<!-- Requirements Checklist -->
+<div class="mt-6 bg-slate-100 dark:bg-slate-900 p-4 rounded-lg">
+<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+                        Document valide et non expiré
+                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+                        Tous les coins doivent être visibles
+                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm mt-0.5">check_circle</span>
+                        Photo claire sans reflets lumineux
+                    </li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Bottom Action Button -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 max-w-md mx-auto">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 active:scale-95 transition-all">
+            Soumettre pour Vérification
+        </button>
+</div>
+</body></html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Succès &amp; Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102210",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col items-center">
+<div class="relative flex h-full min-h-screen w-full max-w-[430px] flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-x-hidden">
+<!-- TopAppBar (iOS Style) -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="w-12"></div> <!-- Spacer for centering -->
+<h2 class="text-background-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Confirmation</h2>
+<div class="w-12 flex justify-end">
+<span class="material-symbols-outlined text-background-dark dark:text-white cursor-pointer">more_horiz</span>
+</div>
+</div>
+<!-- Success Animation/Icon State -->
+<div class="flex flex-col px-4 py-8">
+<div class="flex flex-col items-center gap-6">
+<!-- Large Success Icon Circle -->
+<div class="relative flex items-center justify-center w-32 h-32 rounded-full bg-primary/20">
+<div class="flex items-center justify-center w-24 h-24 rounded-full bg-primary shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-background-dark text-6xl">check_circle</span>
+</div>
+</div>
+<div class="flex max-w-[480px] flex-col items-center gap-2">
+<p class="text-background-dark dark:text-white text-3xl font-extrabold leading-tight tracking-[-0.015em] text-center">Succès !</p>
+<p class="text-background-dark/70 dark:text-white/70 text-base font-medium leading-normal max-w-[300px] text-center">
+                        Votre transaction InfluenceHub a été validée avec succès.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Transaction Details Section -->
+<div class="mt-4 mx-4 bg-white dark:bg-background-dark/50 rounded-xl border border-primary/10 shadow-sm overflow-hidden">
+<h3 class="text-background-dark dark:text-white text-base font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Détails de la transaction</h3>
+<div class="p-4 space-y-1">
+<div class="flex justify-between items-center py-2 border-b border-background-light dark:border-white/5">
+<p class="text-background-dark/60 dark:text-white/60 text-sm font-medium">ID Transaction</p>
+<p class="text-background-dark dark:text-white text-sm font-bold text-right font-mono">#HUB-9921</p>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-background-light dark:border-white/5">
+<p class="text-background-dark/60 dark:text-white/60 text-sm font-medium">Date</p>
+<p class="text-background-dark dark:text-white text-sm font-medium text-right">24 Octobre 2023, 14:32</p>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-background-light dark:border-white/5">
+<p class="text-background-dark/60 dark:text-white/60 text-sm font-medium">Méthode</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">account_balance_wallet</span>
+<p class="text-background-dark dark:text-white text-sm font-medium text-right">Wallet InfluenceHub</p>
+</div>
+</div>
+<div class="flex justify-between items-center py-3">
+<p class="text-background-dark/60 dark:text-white/60 text-sm font-medium">Montant Total</p>
+<p class="text-primary text-xl font-extrabold leading-tight text-right">+150.00 €</p>
+</div>
+</div>
+</div>
+<!-- Status Pill -->
+<div class="mt-6 flex justify-center">
+<div class="flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-primary text-xs font-bold uppercase tracking-wider">Confirmé par le réseau</span>
+</div>
+</div>
+<!-- Spacer to push buttons to bottom if needed on larger screens -->
+<div class="flex-grow"></div>
+<!-- ButtonGroup -->
+<div class="flex justify-center mt-auto pb-10">
+<div class="flex flex-1 gap-4 max-w-[480px] flex-col items-stretch px-6 py-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em] w-full hover:brightness-95 transition-all shadow-lg shadow-primary/20">
+<span class="truncate">Retour au tableau de bord</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-white dark:bg-white/10 text-background-dark dark:text-white border border-background-dark/10 dark:border-white/10 text-base font-bold leading-normal tracking-[0.015em] w-full hover:bg-background-light dark:hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined mr-2">download</span>
+<span class="truncate">Télécharger le reçu</span>
+</button>
+</div>
+</div>
+<!-- iOS Home Indicator Placeholder -->
+<div class="h-1.5 w-32 bg-background-dark/20 dark:bg-white/20 mx-auto mb-2 rounded-full"></div>
+</div>
+</body></html>

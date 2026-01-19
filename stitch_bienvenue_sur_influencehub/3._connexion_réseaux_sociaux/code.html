@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Connexion Réseaux Sociaux</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen">
+<div class="max-w-[430px] mx-auto min-h-screen flex flex-col bg-white dark:bg-[#161b22] shadow-xl">
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-[#0d131b] dark:text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Connexion</h2>
+</div>
+<!-- ProgressBar -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex gap-6 justify-between">
+<p class="text-[#0d131b] dark:text-slate-300 text-base font-medium leading-normal">Progression de l'inscription</p>
+<p class="text-[#0d131b] dark:text-slate-400 text-sm font-normal leading-normal">3 sur 5</p>
+</div>
+<div class="rounded-full bg-[#cfd9e7] dark:bg-slate-700 h-2 overflow-hidden">
+<div class="h-2 rounded-full bg-primary" style="width: 60%;"></div>
+</div>
+</div>
+<!-- HeadlineText -->
+<div class="px-4 pt-6">
+<h1 class="text-[#0d131b] dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left">
+                Reliez vos comptes
+            </h1>
+</div>
+<!-- BodyText -->
+<div class="px-4 pt-2 pb-6">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-base font-normal leading-relaxed">
+                Connectez vos réseaux pour que vos statistiques soient importées automatiquement sur votre profil. Cela augmente votre crédibilité auprès des marques.
+            </p>
+</div>
+<!-- Social List Section -->
+<div class="flex flex-col gap-2 px-4 flex-1">
+<!-- Instagram -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 rounded-2xl px-4 min-h-[80px] py-2 justify-between border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-xl bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] shrink-0 size-12 text-white">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-white text-base font-semibold leading-normal line-clamp-1">Instagram</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Non connecté</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[90px] cursor-pointer items-center justify-center rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal transition-all hover:bg-primary/90">
+<span class="truncate">Connecter</span>
+</button>
+</div>
+</div>
+<!-- TikTok -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 rounded-2xl px-4 min-h-[80px] py-2 justify-between border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-xl bg-black shrink-0 size-12 text-white">
+<span class="material-symbols-outlined">music_note</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-white text-base font-semibold leading-normal line-clamp-1">TikTok</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Non connecté</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[90px] cursor-pointer items-center justify-center rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal transition-all hover:bg-primary/90">
+<span class="truncate">Connecter</span>
+</button>
+</div>
+</div>
+<!-- YouTube -->
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-800/50 rounded-2xl px-4 min-h-[80px] py-2 justify-between border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-xl bg-[#FF0000] shrink-0 size-12 text-white">
+<span class="material-symbols-outlined">play_circle</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-white text-base font-semibold leading-normal line-clamp-1">YouTube</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Non connecté</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[90px] cursor-pointer items-center justify-center rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal transition-all hover:bg-primary/90">
+<span class="truncate">Connecter</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Security Info Card -->
+<div class="mx-4 my-6 p-4 bg-blue-50 dark:bg-primary/10 rounded-2xl flex gap-3 items-start border border-blue-100 dark:border-primary/20">
+<span class="material-symbols-outlined text-primary text-xl">verified_user</span>
+<p class="text-primary dark:text-blue-400 text-xs font-medium leading-normal">
+                Nous ne publierons rien sans votre accord. Vos données sont cryptées et utilisées uniquement pour générer vos rapports d'influence.
+            </p>
+</div>
+<!-- Footer Action -->
+<div class="p-4 mt-auto pb-8">
+<button class="w-full bg-primary text-white py-4 rounded-full font-bold text-lg shadow-lg shadow-primary/20 flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                Continuer
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="text-center text-[#4c6c9a] dark:text-slate-400 text-sm font-medium mt-4 cursor-pointer">
+                Passer cette étape
+            </p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d131b] dark:text-slate-100 antialiased">
+<div class="relative mx-auto flex h-full min-h-screen max-w-[430px] flex-col overflow-x-hidden shadow-2xl bg-white dark:bg-[#101822]">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-[#101822]/80 backdrop-blur-md p-4 pb-2 justify-between border-b border-slate-100 dark:border-slate-800">
+<div class="text-[#0d131b] dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer" data-icon="ArrowLeft">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Récompenses Parrainage</h2>
+</div>
+<div class="flex flex-col flex-1 pb-32">
+<!-- Stats -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-primary/10 border border-primary/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">payments</span>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-medium leading-normal">Bonus cumulés</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-light text-2xl font-extrabold leading-tight">150,00 €</p>
+<p class="text-[#07883b] text-sm font-bold leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                        +25% ce mois
+                    </p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400 text-xl">group</span>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-medium leading-normal">Amis invités</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-light text-2xl font-extrabold leading-tight">12</p>
+<p class="text-[#07883b] text-sm font-bold leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">add_circle</span>
+                        +2 nouveaux
+                    </p>
+</div>
+</div>
+<!-- SectionHeader - Current Tier -->
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pt-6">Niveau de réduction actuel</h3>
+<!-- ProgressBar -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex items-center justify-between bg-primary/5 p-3 rounded-lg border border-primary/10">
+<div class="flex flex-col">
+<p class="text-primary text-sm font-bold uppercase tracking-wider">Palier Actuel</p>
+<p class="text-[#0d131b] dark:text-white text-xl font-extrabold">10% de commission</p>
+</div>
+<div class="bg-primary text-white size-12 flex items-center justify-center rounded-full font-bold shadow-lg shadow-primary/30">
+                        10%
+                    </div>
+</div>
+<div class="mt-2">
+<div class="flex gap-6 justify-between mb-2">
+<p class="text-[#0d131b] dark:text-slate-200 text-sm font-semibold leading-normal">Prochain palier : 15%</p>
+<p class="text-primary text-sm font-bold leading-normal">70% complété</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-slate-700 h-2.5 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 70%;"></div>
+</div>
+<div class="flex items-center gap-2 mt-3 text-[#4c6c9a] dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">info</span>
+<p class="text-sm font-medium leading-normal">Plus que 3 parrainages pour augmenter votre commission</p>
+</div>
+</div>
+</div>
+<!-- Referral Code Section (New) -->
+<div class="mx-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-dashed border-slate-300 dark:border-slate-600 flex items-center justify-between">
+<div>
+<p class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest mb-1">Votre code</p>
+<p class="text-lg font-mono font-bold text-primary tracking-widest">INFLU-MARC-2024</p>
+</div>
+<button class="bg-white dark:bg-slate-700 p-2 rounded-lg shadow-sm border border-slate-200 dark:border-slate-600">
+<span class="material-symbols-outlined text-primary">content_copy</span>
+</button>
+</div>
+<!-- SectionHeader - Friends List -->
+<div class="flex items-center justify-between px-4 pt-8 pb-2">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Amis parrainés</h3>
+<span class="text-primary text-sm font-bold cursor-pointer">Voir tout</span>
+</div>
+<!-- Friends List Content -->
+<div class="flex flex-col px-4 gap-3">
+<!-- Friend Item 1 -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-full overflow-hidden bg-slate-200">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Portrait of a smiling young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1EyM54eJ-6BEvCr1Xoa29UhvHhSZesd21IchvLuTUNbqKZpJ04G4Tv2y4FMQQGZ05ixFk-WHmMoMff2SEhd1YZFKNGx7J14r9EQFcK4bCii8tA9OZVtyRbi56E0v5XMsO6axOKSNzen6dqh8cDXyAkWzlFekfN_RnNhY4yihnVpXQ7lMu0NIdtgh44u-6COLAQ-qY0eE_PGfDTF3zt8pyK3OMIbDcI6DzDgVVuwjefVgmUJ0jfBSellUt6021eVOW2Xz2PDvDiLg"/>
+</div>
+<div>
+<p class="text-sm font-bold text-[#0d131b] dark:text-white">Lucas Bernard</p>
+<p class="text-xs text-slate-500">Inscrit le 12 Mars</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-[#07883b] text-sm font-bold">+15,00 €</span>
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-[#07883b]/10 text-[#07883b] font-bold uppercase">Validé</span>
+</div>
+</div>
+<!-- Friend Item 2 -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-full overflow-hidden bg-slate-200">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Portrait of a stylish young woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-njem0ahUskw9DG4TDOkzv8iFiOXabrVXdMBAiCofz0bOp1_6meBbtrp-jd7rOjOC0Fni5KOhhSR0CyTVy06OoPXr_vFscAOqnS9r-nIXiJ0K4hQ_jCypxL6Itm206Q7UB4iYJ91itTaOWVIc3Yvl6__LMAytapSNYt_DFqrKUuTBaA0MejgEK1QY9L8mwgFh_vFUoT50vRLJTFUNlszNz2gPQYZAy2ecaKdQ-NEkC89hSXHHN-sb9HlNNfWRtNsphyQY3vNQbeQ"/>
+</div>
+<div>
+<p class="text-sm font-bold text-[#0d131b] dark:text-white">Sarah Lefebvre</p>
+<p class="text-xs text-slate-500">Inscrit le 10 Mars</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-[#07883b] text-sm font-bold">+15,00 €</span>
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-[#07883b]/10 text-[#07883b] font-bold uppercase">Validé</span>
+</div>
+</div>
+<!-- Friend Item 3 (Pending) -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800 opacity-70">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-full overflow-hidden bg-slate-200">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Portrait of a man with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7eqnmadjm28kUHXhk51Wmc54ZkbFPjVkROHh1TgLO3jAlBO4icO0vNmnoygtixV3jQaq6ZZbcVjromNqFqRfU3qPlo1s8ipPkmRyB6AVreWxfKLaA9z0-bV8_ZIvePD6oWZWqBY8aCnwDNcbq91XHMpshGbS9YL5Hkjs_XWzgg_sxsTn8lLRYsF-GaMP8wQ_w3cJoMAU7cHEIwFZ4CS1IJ_niZF_javBCVlnZpAdlesd-vSnqezKh4xmHpzew32lVMU9QeNridT0"/>
+</div>
+<div>
+<p class="text-sm font-bold text-[#0d131b] dark:text-white">Thomas Petit</p>
+<p class="text-xs text-slate-500">Inscrit le 14 Mars</p>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-slate-400 text-sm font-bold">En attente</span>
+<span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-500 font-bold uppercase">Vérification</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Button - Invite More -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] p-6 bg-white/90 dark:bg-[#101822]/90 backdrop-blur-md border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2 transition-transform active:scale-95">
+<span class="material-symbols-outlined">person_add</span>
+                Inviter plus d'amis
+            </button>
+<div class="h-4"></div> <!-- Home Indicator space -->
+</div>
+</div>
+</body></html>

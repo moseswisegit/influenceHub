@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Analytics &amp; Performance PME - Thème Clair</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "success": "#10b981",
+                        "warning": "#f59e0b",
+                        "danger": "#ef4444",
+                        "surface": "#ffffff",
+                        "background": "#ffffff",
+                    },
+                    fontFamily: {
+                        "sans": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "ios": "1.25rem",
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+        }
+        .ios-shadow {
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-slate-900">
+<header class="sticky top-0 z-50 glass-header border-b border-slate-100">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto">
+<button class="flex size-10 items-center justify-center rounded-full active:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-900">arrow_back_ios_new</span>
+</button>
+<h1 class="text-[17px] font-bold tracking-tight flex-1 text-center">Analytics Campagne</h1>
+<button class="flex size-10 items-center justify-center rounded-full active:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-slate-900">tune</span>
+</button>
+</div>
+</header>
+<main class="max-w-md mx-auto pb-32">
+<div class="px-5 pt-6 pb-2">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-slate-400 text-xs font-bold uppercase tracking-widest mb-1">Performance Globale</p>
+<h2 class="text-2xl font-extrabold tracking-tight">Tableau de bord</h2>
+</div>
+<div class="flex items-center gap-1.5 bg-slate-100 px-3 py-1.5 rounded-full text-slate-600 text-xs font-bold cursor-pointer active:scale-95 transition-transform">
+<span>Nov 2023</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</div>
+</div>
+<div class="px-5 pt-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow">
+<div class="flex items-center gap-2 mb-3">
+<div class="size-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</div>
+<span class="text-slate-500 text-xs font-semibold">Portée</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-extrabold tracking-tight">125.4K</span>
+<div class="flex items-center gap-1 text-success text-[11px] font-bold mt-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+15.2%</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow">
+<div class="flex items-center gap-2 mb-3">
+<div class="size-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<span class="text-slate-500 text-xs font-semibold">Engagement</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-extrabold tracking-tight">4.28%</span>
+<div class="flex items-center gap-1 text-success text-[11px] font-bold mt-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+0.5%</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow">
+<div class="flex items-center gap-2 mb-3">
+<div class="size-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">ads_click</span>
+</div>
+<span class="text-slate-500 text-xs font-semibold">Clics</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-extrabold tracking-tight">12,840</span>
+<div class="flex items-center gap-1 text-danger text-[11px] font-bold mt-1">
+<span class="material-symbols-outlined text-sm">trending_down</span>
+<span>-2.1%</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow">
+<div class="flex items-center gap-2 mb-3">
+<div class="size-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<span class="text-slate-500 text-xs font-semibold">Ventes Est.</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-extrabold tracking-tight text-primary">€8,250</span>
+<div class="flex items-center gap-1 text-success text-[11px] font-bold mt-1">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+24.8%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 px-5">
+<div class="bg-white rounded-ios border border-slate-100 ios-shadow p-5">
+<div class="flex justify-between items-center mb-6">
+<div>
+<h3 class="font-bold text-lg leading-none">Évolution Trafic</h3>
+<p class="text-slate-400 text-xs mt-1">Clics par jour ce mois-ci</p>
+</div>
+<div class="bg-primary/10 text-primary px-2.5 py-1 rounded-full text-xs font-bold">
+                    +18% ce mois
+                </div>
+</div>
+<div class="relative h-[180px] w-full mt-4">
+<svg class="overflow-visible" height="100%" preserveAspectRatio="none" viewBox="0 0 400 150" width="100%">
+<defs>
+<linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#136dec" stop-opacity="0.15"></stop>
+<stop offset="100%" stop-color="#136dec" stop-opacity="0"></stop>
+</linearGradient>
+<filter height="140%" id="shadow" width="140%" x="-20%" y="-20%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3"></feGaussianBlur>
+<feOffset dx="0" dy="4" result="offsetblur"></feOffset>
+<feComponentTransfer>
+<feFuncA slope="0.2" type="linear"></feFuncA>
+</feComponentTransfer>
+<feMerge>
+<feMergeNode></feMergeNode>
+<feMergeNode in="SourceGraphic"></feMergeNode>
+</feMerge>
+</filter>
+</defs>
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="400" y1="150" y2="150"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="400" y1="100" y2="100"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="400" y1="50" y2="50"></line>
+<path d="M0,120 C40,110 80,40 120,60 C160,80 200,140 240,110 C280,80 320,10 360,30 C400,50 400,150 0,150 Z" fill="url(#chartGradient)"></path>
+<path d="M0,120 C40,110 80,40 120,60 C160,80 200,140 240,110 C280,80 320,10 360,30" fill="none" filter="url(#shadow)" stroke="#136dec" stroke-linecap="round" stroke-width="4"></path>
+<circle cx="120" cy="60" fill="white" r="4" stroke="#136dec" stroke-width="2"></circle>
+<circle cx="320" cy="10" fill="white" r="4" stroke="#136dec" stroke-width="2"></circle>
+</svg>
+<div class="flex justify-between mt-4">
+<span class="text-[10px] font-bold text-slate-400">01 NOV</span>
+<span class="text-[10px] font-bold text-slate-400">10 NOV</span>
+<span class="text-[10px] font-bold text-slate-400">20 NOV</span>
+<span class="text-[10px] font-bold text-slate-400">30 NOV</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 px-5">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-extrabold tracking-tight">Top Performance</h3>
+<button class="text-primary text-sm font-bold active:opacity-60 transition-opacity">Voir tout</button>
+</div>
+<div class="space-y-3">
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow flex items-center justify-between hover:border-primary/20 transition-all cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-12 rounded-full border-2 border-white ios-shadow overflow-hidden bg-slate-100">
+<img alt="Sarah Jenkins" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7Ta6wFs6cYRVLPUCxUDjzSxpg0yBv9oGgU8xYzIzZevJD4go94ceaXqhrPGO2HCrOI-GVn89NrtOfCJs4TBgVsyhYCrRksXkRoDBoJgOmW1xSm1JsgBY3ATRt1b_JxtM9FHqKAnPXAAwim3E2dM69NgUAuNFF2Zpi9r9SSK5s-krYwyWtwxQadyrhohbWWnTv4q6exYiOUjeDhhA5f3ZAry0lBTE5cJnqWXZdkIqiDtdnZBOJl_Jm6KT_zvOh_cvyuhJLoDJ8dA"/>
+</div>
+<div class="absolute -bottom-1 -right-1 size-5 bg-success rounded-full border-2 border-white flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[10px] font-bold">verified</span>
+</div>
+</div>
+<div>
+<p class="font-bold text-slate-900 leading-tight">Sarah Jenkins</p>
+<p class="text-slate-400 text-xs font-medium">@sarah_lifestyle • 12.4%</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-extrabold text-slate-900">5.2k Clicks</p>
+<p class="text-success text-[11px] font-bold">ROI +4.2%</p>
+</div>
+</div>
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow flex items-center justify-between hover:border-primary/20 transition-all cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-12 rounded-full border-2 border-white ios-shadow overflow-hidden bg-slate-100">
+<img alt="Marcus Chen" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpfnEMwk9dQzIW294yIGjnfApZPi3d-tx7NvXlD2bJIWU7cS3sG7nNFWfGX1A8PyeTgy7sSbY2xSBT08KTDQBaw9cdXqMiFDzBaVEDCoZaobYuC3iCDt6jMOJe4tT8Gcvn1ZcMpKggeqCLhacpPGe0ZmGqZrBPNkodyvmBDq58T9-EwjB0BGLrrXczI0k053Q9tv-tNm2X21cH9IEn7Jr89_eMlPWwPvxUa6okVZIHgP37Bp-PI-Fe6g4QWGBjzOCpuoqugQZOOTM"/>
+</div>
+</div>
+<div>
+<p class="font-bold text-slate-900 leading-tight">Marcus Chen</p>
+<p class="text-slate-400 text-xs font-medium">@mchen_tech • 8.1%</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-extrabold text-slate-900">3.8k Clicks</p>
+<p class="text-success text-[11px] font-bold">ROI +2.8%</p>
+</div>
+</div>
+<div class="bg-white p-4 rounded-ios border border-slate-100 ios-shadow flex items-center justify-between hover:border-primary/20 transition-all cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="size-12 rounded-full border-2 border-white ios-shadow overflow-hidden bg-slate-100">
+<img alt="Elena Rodriguez" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGp6in0RS9FZKOSV7d3WdXpPtBuAX7ddYgGSSQenj7mUWBtvvNKPx7v6vjFNnZWzYvMci8-L8n0u0hdMNdKh7Qlm2jMZJH_WNjuTWDd7AKWEuWcOAyilGjalFtxEJpfslh0WATCkJUkXnsl10io8h22Qd0ihLnOxPs8OyadYoPaFio1CBuH4f2N92h5WUZmVoiuEPsJPvEjMAmz2BX1oNSJO8bo4if56jVK8MtBFYZ81-k816FGnkI9nHlWhsp7zYDNQJoPQ4rnvw"/>
+</div>
+</div>
+<div>
+<p class="font-bold text-slate-900 leading-tight">Elena Rodriguez</p>
+<p class="text-slate-400 text-xs font-medium">@elena_daily • 10.5%</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-extrabold text-slate-900">2.9k Clicks</p>
+<p class="text-danger text-[11px] font-bold">ROI -0.4%</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-xl border-t border-slate-100 p-5 safe-area-bottom z-[60]">
+<div class="max-w-md mx-auto">
+<button class="w-full bg-slate-900 hover:bg-black text-white flex items-center justify-center gap-3 h-[58px] rounded-ios font-bold shadow-lg shadow-slate-200 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">description</span>
+<span>Exporter le Rapport PDF</span>
+</button>
+</div>
+</div>
+
+</body></html>

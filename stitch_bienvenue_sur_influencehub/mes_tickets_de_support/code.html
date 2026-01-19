@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "surface-bg": "#ffffff",
+                        "border-light": "#f2f2f2",
+                        "text-main": "#1a1a1a",
+                        "text-muted": "#6b7280",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Mes Tickets de Support</title>
+<style type="text/tailwindcss">
+        body {
+            min-height: 100dvh;
+            background-color: #f8f9fa;
+        }
+        .ios-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display text-text-main">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto bg-white border-x border-border-light shadow-2xl">
+<header class="sticky top-0 z-20 bg-white/95 backdrop-blur-md border-b border-border-light">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-50 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-text-main text-[22px]">arrow_back_ios_new</span>
+</div>
+<h2 class="text-text-main text-[17px] font-bold tracking-tight flex-1 text-center">Mes Tickets</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-gray-50 transition-colors">
+<span class="material-symbols-outlined text-text-main text-[24px]">search</span>
+</button>
+</div>
+</div>
+<div class="px-4 py-3">
+<div class="flex h-10 items-center justify-center rounded-lg bg-gray-100 p-0.5">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[7px] has-[:checked]:bg-white has-[:checked]:shadow-sm text-text-muted has-[:checked]:text-text-main text-[13px] font-semibold transition-all">
+<span>Ouverts</span>
+<input checked="" class="hidden" name="status-filter" type="radio" value="Ouverts"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[7px] has-[:checked]:bg-white has-[:checked]:shadow-sm text-text-muted has-[:checked]:text-text-main text-[13px] font-semibold transition-all">
+<span>En cours</span>
+<input class="hidden" name="status-filter" type="radio" value="En cours"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[7px] has-[:checked]:bg-white has-[:checked]:shadow-sm text-text-muted has-[:checked]:text-text-main text-[13px] font-semibold transition-all">
+<span>Résolus</span>
+<input class="hidden" name="status-filter" type="radio" value="Résolus"/>
+</label>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-32">
+<div class="px-4 pt-6 pb-2">
+<h3 class="text-text-main text-lg font-bold">Discussions actives</h3>
+<p class="text-text-muted text-sm">2 tickets nécessitent une attention</p>
+</div>
+<div class="mt-2 divide-y divide-border-light">
+<div class="flex items-center gap-4 bg-white px-4 py-4 hover:bg-gray-50 cursor-pointer transition-colors active:bg-gray-100">
+<div class="flex items-center justify-center rounded-2xl bg-blue-50 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<p class="text-text-main text-base font-bold truncate">Problème de paiement - Campagne Bio</p>
+<span class="text-[11px] font-bold text-primary bg-blue-50 px-2 py-0.5 rounded-full uppercase tracking-wider">Nouveau</span>
+</div>
+<p class="text-text-muted text-[13px] font-medium">ID: #8492 • Créé le 12 Oct.</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-gray-300 text-[20px]">chevron_right</span>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white px-4 py-4 hover:bg-gray-50 cursor-pointer transition-colors active:bg-gray-100">
+<div class="flex items-center justify-center rounded-2xl bg-orange-50 text-orange-500 shrink-0 size-12">
+<span class="material-symbols-outlined">settings_suggest</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<p class="text-text-main text-base font-bold truncate">Accès plateforme technique</p>
+<div class="size-2 rounded-full bg-primary animate-pulse"></div>
+</div>
+<p class="text-text-muted text-[13px] font-medium">ID: #8410 • Réponse il y a 2h</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-gray-300 text-[20px]">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="px-4 pt-8 pb-2">
+<h3 class="text-text-main text-lg font-bold">Dernière réponse de l'agent</h3>
+</div>
+<div class="mx-4 my-2 p-5 rounded-3xl bg-white border border-border-light ios-shadow">
+<div class="flex items-center gap-3 mb-4">
+<div class="size-11 rounded-full bg-gray-100 overflow-hidden flex items-center justify-center border border-border-light">
+<span class="material-symbols-outlined text-gray-400">support_agent</span>
+</div>
+<div>
+<p class="text-sm font-bold text-text-main">Thomas (Support Client)</p>
+<div class="flex items-center gap-1.5">
+<span class="size-1.5 rounded-full bg-green-500"></span>
+<p class="text-xs text-text-muted">Agent dédié • En ligne</p>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 p-4 rounded-2xl border-l-[3px] border-primary">
+<p class="text-sm leading-relaxed text-gray-700 italic">"Bonjour, j'ai bien pris en compte votre demande concernant la campagne Bio. Je viens de débloquer le versement..."</p>
+</div>
+<button class="w-full mt-5 py-3 text-primary text-[14px] font-bold bg-blue-50 rounded-xl hover:bg-blue-100 transition-colors active:scale-[0.98]">
+                    Répondre à Thomas
+                </button>
+</div>
+</main>
+<div class="fixed bottom-24 right-6 sm:absolute">
+<button class="flex items-center justify-center size-14 rounded-full bg-primary text-white shadow-xl hover:shadow-2xl transition-all active:scale-95">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-xl border-t border-border-light px-4 pt-3 pb-8">
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center size-10 rounded-full text-primary hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-[26px]">add_circle</span>
+</button>
+<div class="flex-1 bg-gray-100 rounded-[20px] px-4 py-2 border border-transparent focus-within:bg-white focus-within:border-primary/20 transition-all">
+<input class="bg-transparent border-none focus:ring-0 text-[15px] w-full text-text-main placeholder-text-muted" placeholder="Répondre..." type="text"/>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary text-white shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px] font-bold">arrow_upward</span>
+</button>
+</div>
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-gray-200 rounded-full"></div>
+</div>
+</div>
+
+</body></html>

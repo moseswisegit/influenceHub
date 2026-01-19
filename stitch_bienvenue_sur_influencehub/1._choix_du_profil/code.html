@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Choix du Profil - InfluenceHub</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d131b] dark:text-slate-50 min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-slate-50 cursor-pointer">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">InfluenceHub</h2>
+</header>
+<main class="flex-1 flex flex-col max-w-md mx-auto w-full">
+<!-- HeadlineText -->
+<section class="pt-8 pb-2">
+<h1 class="text-[#0d131b] dark:text-slate-50 tracking-tight text-[32px] font-bold leading-tight px-6 text-center">
+                Bienvenue sur InfluenceHub
+            </h1>
+</section>
+<!-- BodyText -->
+<section class="pb-6">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-base font-normal leading-normal px-8 text-center">
+                Choisissez votre profil pour commencer votre expérience personnalisée.
+            </p>
+</section>
+<!-- ImageGrid (Role Selection) -->
+<section class="px-4 py-2 flex-1">
+<div class="grid grid-cols-1 gap-4">
+<!-- Influencer Card -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl border-2 border-transparent bg-white dark:bg-slate-800 shadow-sm hover:border-primary transition-all cursor-pointer ring-1 ring-slate-200 dark:ring-slate-700">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">star_rate</span>
+</div>
+<div class="flex-1">
+<p class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight">Je suis un Influenceur</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal mt-1">Je souhaite collaborer avec des marques de qualité.</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-300 dark:border-slate-600 group-hover:border-primary group-hover:bg-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-xs opacity-0 group-hover:opacity-100">check</span>
+</div>
+</div>
+<div class="w-full h-32 bg-center bg-no-repeat bg-cover rounded-lg overflow-hidden" data-alt="Happy content creator recording a video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZqumvbKd0TbJcSwJTelMYQgGu4jIYJJUWuyK7uedT9CSTqJbKcAYh6tmv0t606o1Yq7IYrgSTPdKBldE_f0b5ctgPCuMytTzbnK5KnQO7a_D-gXf1aRRSUTkIG0WhSRttdspH8DfOMOue5lyvod1CqtJdWaGe_pTFh54nOpv-4YCOBS0w6vu1_KfMstREdh4gwC8qRU4DETsE7J4q03GNUvyEFn-pK71uPzdkBST0_W0vLcH8nErYGWb-5h-oJDZlBV9d8bLEOXg");'>
+<div class="w-full h-full bg-primary/10"></div>
+</div>
+</div>
+<!-- Company Card -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl border-2 border-transparent bg-white dark:bg-slate-800 shadow-sm hover:border-primary transition-all cursor-pointer ring-1 ring-slate-200 dark:ring-slate-700">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-lg bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">business_center</span>
+</div>
+<div class="flex-1">
+<p class="text-[#0d131b] dark:text-slate-50 text-lg font-bold leading-tight">Je suis une Entreprise</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal mt-1">Je souhaite booster ma visibilité et mes ventes.</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-300 dark:border-slate-600 group-hover:border-primary group-hover:bg-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-xs opacity-0 group-hover:opacity-100">check</span>
+</div>
+</div>
+<div class="w-full h-32 bg-center bg-no-repeat bg-cover rounded-lg overflow-hidden" data-alt="Professional office environment with team collaborating" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_Yb_Z3S_BTbfRKeDF40Gh3ls2HazLmoIsTDehzpDBnQPnM6odTh-9Y2KfTgKEFrx3SblZ_p_hAqUzrDUutjcOlcOEM_GNIW6m1YnuficzYwuK2qxznYzNPxm11wiwicVnlO5rMWtn1WxyRAB318NIQ4nrpUhZ4cm0KU4PVxEgUqnwzx-ULuurOO0JAVDeOT8ImrRGdCD3kTxhkC4DE6BxAbzHjN3jYt73idgOc38Rx-RHgFYqCZMw7MEa7sZ0jX1rpOm6zRQXeVw");'>
+<div class="w-full h-full bg-primary/10"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- SingleButton (Sticky Bottom) -->
+<footer class="p-6 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/25 active:scale-[0.98] transition-transform">
+<span class="truncate">Continuer</span>
+</button>
+<div class="mt-4 text-center">
+<p class="text-xs text-[#4c6c9a] dark:text-slate-500">
+                    En continuant, vous acceptez nos <a class="underline text-primary" href="#">Conditions d'utilisation</a>
+</p>
+</div>
+</footer>
+</main>
+<!-- Bottom Spacing for iOS Home Indicator -->
+<div class="h-8 bg-background-light dark:bg-background-dark"></div>
+</body></html>

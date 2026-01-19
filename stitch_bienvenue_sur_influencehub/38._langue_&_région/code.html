@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>38. Langue &amp; Région - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .radio-dot {
+            --radio-dot-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(19,109,236)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3ccircle cx=%278%27 cy=%278%27 r=%273%27/%3e%3c/svg%3e');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-[#1a2433] p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="text-[#0d131b] dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Langue &amp; Région</h2>
+<div class="flex w-12 items-center justify-end">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0 cursor-pointer">Enregistrer</p>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<!-- SearchBar -->
+<div class="px-4 py-4 bg-white dark:bg-[#1a2433]">
+<label class="flex flex-col min-w-40 h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#4c6c9a] flex border-none bg-[#f0f2f5] dark:bg-[#2a3645] items-center justify-center pl-4 rounded-l-lg" data-icon="search">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-[#0d131b] dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-[#f0f2f5] dark:bg-[#2a3645] h-full placeholder:text-[#4c6c9a] px-4 pl-2 text-base font-normal" placeholder="Rechercher une langue ou une région" value=""/>
+</div>
+</label>
+</div>
+<!-- SectionHeader: Langues -->
+<div class="px-4 pt-4">
+<h3 class="text-[#0d131b] dark:text-slate-100 text-sm font-bold uppercase tracking-wider opacity-60">Langue de l'interface</h3>
+</div>
+<!-- RadioList: Langues -->
+<div class="flex flex-col gap-0 px-4 radio-dot">
+<div class="bg-white dark:bg-[#1a2433] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<label class="flex items-center gap-4 p-4 flex-row-reverse border-b border-slate-100 dark:border-slate-800 cursor-pointer">
+<input checked="" class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="language" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">Français</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 flex-row-reverse border-b border-slate-100 dark:border-slate-800 cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="language" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">English</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 flex-row-reverse border-b border-slate-100 dark:border-slate-800 cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="language" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">Español</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 flex-row-reverse cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="language" type="radio"/>
+<div class="flex grow flex-col">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">Português</p>
+</div>
+</label>
+</div>
+</div>
+<!-- SectionHeader: Devise -->
+<div class="px-4 pt-6">
+<h3 class="text-[#0d131b] dark:text-slate-100 text-sm font-bold uppercase tracking-wider opacity-60">Devise de paiement</h3>
+</div>
+<!-- RadioList: Devise -->
+<div class="flex flex-col gap-0 px-4 radio-dot mb-8">
+<div class="bg-white dark:bg-[#1a2433] rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<label class="flex items-center gap-4 p-4 flex-row-reverse border-b border-slate-100 dark:border-slate-800 cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="currency" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex justify-between items-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">Euro (EUR)</p>
+<span class="text-slate-400 font-normal mr-4">€</span>
+</div>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 flex-row-reverse border-b border-slate-100 dark:border-slate-800 cursor-pointer">
+<input checked="" class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="currency" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex justify-between items-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">Franc CFA (XAF)</p>
+<span class="text-slate-400 font-normal mr-4">CFA</span>
+</div>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 flex-row-reverse cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#cfd9e7] dark:border-[#3e4d61] bg-transparent text-transparent checked:border-primary checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="currency" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex justify-between items-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium">US Dollar (USD)</p>
+<span class="text-slate-400 font-normal mr-4">$</span>
+</div>
+</div>
+</label>
+</div>
+<p class="mt-4 px-2 text-xs text-slate-500 dark:text-slate-400 text-center leading-relaxed">
+                    Certains changements peuvent nécessiter le redémarrage de l'application pour être pleinement appliqués à tous les services.
+                </p>
+</div>
+<div class="px-4 pb-10">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-base shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors">
+                    Appliquer les modifications
+                </button>
+</div>
+</div>
+<div class="h-5 bg-background-light dark:bg-background-dark"></div>
+</div>
+</body></html>

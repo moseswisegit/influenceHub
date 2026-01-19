@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Calendrier Publications - InfluenceHub</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Calendrier</h2>
+        <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary text-white">
+                <span class="material-symbols-outlined text-[24px]">add</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Month Selector -->
+    <div class="px-4 pt-4 flex items-center justify-between">
+        <button class="text-gray-600 dark:text-gray-400">
+            <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <h3 class="text-lg font-bold text-gray-900 dark:text-white">Février 2024</h3>
+        <button class="text-gray-600 dark:text-gray-400">
+            <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+    </div>
+
+    <!-- Calendar Grid -->
+    <div class="px-4 pt-4">
+        <div class="grid grid-cols-7 gap-1 mb-2">
+            <div class="text-center text-xs text-gray-500 font-bold py-2">L</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">M</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">M</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">J</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">V</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">S</div>
+            <div class="text-center text-xs text-gray-500 font-bold py-2">D</div>
+        </div>
+        <div class="grid grid-cols-7 gap-1">
+            <div class="aspect-square"></div>
+            <div class="aspect-square"></div>
+            <div class="aspect-square"></div>
+            <div class="aspect-square"></div>
+            <div class="aspect-square bg-primary/10 rounded-lg flex items-center justify-center">
+                <span class="text-xs font-bold text-primary">1</span>
+            </div>
+            <div class="aspect-square bg-blue-100 dark:bg-blue-900/30 rounded-lg flex flex-col items-center justify-center">
+                <span class="text-xs font-bold text-gray-900 dark:text-white">2</span>
+                <span class="w-1 h-1 bg-blue-600 rounded-full mt-0.5"></span>
+            </div>
+            <div class="aspect-square bg-green-100 dark:bg-green-900/30 rounded-lg flex flex-col items-center justify-center">
+                <span class="text-xs font-bold text-gray-900 dark:text-white">3</span>
+                <span class="w-1 h-1 bg-green-600 rounded-full mt-0.5"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scheduled Posts -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Publications Programmées</h3>
+        <div class="space-y-2">
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-3 border border-gray-100 dark:border-gray-700">
+                <div class="flex items-center gap-3">
+                    <div class="size-12 rounded-lg bg-gradient-to-br from-blue-400 to-purple-500"></div>
+                    <div class="flex-1">
+                        <p class="text-sm font-bold text-gray-900 dark:text-white">Post Instagram</p>
+                        <p class="text-xs text-gray-500">15/02/2024 • 14:00</p>
+                    </div>
+                    <button class="text-primary">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">dashboard</span>
+            <span class="text-[10px] font-medium">Dashboard</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">explore</span>
+            <span class="text-[10px] font-medium">Explorer</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span class="text-[10px] font-medium">Messages</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">person</span>
+            <span class="text-[10px] font-medium">Profil</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

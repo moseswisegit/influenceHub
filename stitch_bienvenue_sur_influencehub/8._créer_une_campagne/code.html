@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom range slider styling */
+        input[type='range']::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #136dec;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen font-display">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark px-4 py-4 border-b border-slate-200 dark:border-slate-800">
+<div class="text-[#0d131b] dark:text-white flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Créer une Campagne</h2>
+</div>
+<!-- Main Content Area -->
+<main class="max-w-md mx-auto pb-32">
+<!-- Progress Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-6">
+<div class="h-2 w-8 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-[#cfd9e7] dark:bg-slate-700"></div>
+<div class="h-2 w-2 rounded-full bg-[#cfd9e7] dark:bg-slate-700"></div>
+<div class="h-2 w-2 rounded-full bg-[#cfd9e7] dark:bg-slate-700"></div>
+</div>
+<!-- Section Headline -->
+<div class="px-4 mb-6">
+<h3 class="text-[#0d131b] dark:text-white tracking-tight text-2xl font-bold leading-tight">Détails de la campagne</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Étape 1 sur 4 : Informations de base</p>
+</div>
+<!-- Form Fields -->
+<div class="space-y-4 px-4">
+<!-- Campaign Title -->
+<div class="flex flex-col w-full">
+<label class="flex flex-col w-full">
+<p class="text-[#0d131b] dark:text-slate-200 text-base font-semibold leading-normal pb-2">Titre de la campagne</p>
+<input class="form-input flex w-full rounded-xl text-[#0d131b] dark:text-white border border-[#cfd9e7] dark:border-slate-700 bg-white dark:bg-slate-800 focus:ring-2 focus:ring-primary focus:border-primary h-14 placeholder:text-slate-400 p-4 text-base" placeholder="Ex: Lancement Collection Été 2024" type="text"/>
+</label>
+</div>
+<!-- Niche Selection (Custom Component) -->
+<div class="flex flex-col w-full pt-2">
+<p class="text-[#0d131b] dark:text-slate-200 text-base font-semibold leading-normal pb-3">Niche / Secteur d'activité</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 rounded-full bg-primary text-white text-sm font-medium">Mode</span>
+<span class="px-4 py-2 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium">Beauté</span>
+<span class="px-4 py-2 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium">Technologie</span>
+<span class="px-4 py-2 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium">Lifestyle</span>
+<span class="px-4 py-2 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium">+ Ajouter</span>
+</div>
+</div>
+<!-- Description -->
+<div class="flex flex-col w-full pt-2">
+<label class="flex flex-col w-full">
+<p class="text-[#0d131b] dark:text-slate-200 text-base font-semibold leading-normal pb-2">Description</p>
+<textarea class="form-input flex w-full rounded-xl text-[#0d131b] dark:text-white border border-[#cfd9e7] dark:border-slate-700 bg-white dark:bg-slate-800 focus:ring-2 focus:ring-primary focus:border-primary min-h-32 placeholder:text-slate-400 p-4 text-base" placeholder="Décrivez vos objectifs et ce que vous attendez des influenceurs..."></textarea>
+</label>
+</div>
+<!-- Budget Slider (Custom Component) -->
+<div class="flex flex-col w-full pt-4">
+<div class="flex justify-between items-center pb-4">
+<p class="text-[#0d131b] dark:text-slate-200 text-base font-semibold">Budget estimé</p>
+<span class="text-primary font-bold text-lg">500€ - 1200€</span>
+</div>
+<div class="relative w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full">
+<div class="absolute h-full bg-primary rounded-full left-[20%] right-[40%]"></div>
+<input class="absolute w-full h-2 appearance-none bg-transparent pointer-events-none" max="5000" min="0" type="range" value="1200"/>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-xs text-slate-400">0€</span>
+<span class="text-xs text-slate-400">5000€+</span>
+</div>
+<p class="text-xs text-slate-500 mt-2 italic">Un budget plus élevé attire des influenceurs avec une plus grande portée.</p>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-md mx-auto flex gap-3">
+<button class="flex-1 h-14 rounded-xl border border-[#cfd9e7] dark:border-slate-700 text-[#0d131b] dark:text-white font-bold text-base bg-transparent">
+                Retour
+            </button>
+<button class="flex-[2] h-14 rounded-xl bg-primary text-white font-bold text-base shadow-lg shadow-primary/20">
+                Suivant
+            </button>
+</div>
+</div>
+</body></html>

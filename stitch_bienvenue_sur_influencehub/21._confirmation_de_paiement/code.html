@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confirmation de Paiement - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec37",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102213",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .celebration-particle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex flex-col transition-colors duration-300">
+<!-- Top Navigation Bar -->
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between sticky top-0 z-10">
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-[#0d1b10] dark:text-white">close</span>
+</button>
+<h2 class="text-[#0d1b10] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Confirmation</h2>
+</div>
+<main class="flex-1 flex flex-col relative overflow-hidden">
+<!-- Celebration Particles (Simplified decorative elements) -->
+<div class="absolute inset-0 pointer-events-none opacity-40">
+<div class="celebration-particle bg-primary left-[10%] top-[15%] rotate-12" style="width: 12px; height: 12px; border-radius: 2px;"></div>
+<div class="celebration-particle bg-blue-400 left-[85%] top-[10%] -rotate-12" style="width: 10px; height: 10px; border-radius: 2px;"></div>
+<div class="celebration-particle bg-yellow-400 left-[20%] top-[40%]" style="width: 8px; height: 8px; border-radius: 50%;"></div>
+<div class="celebration-particle bg-pink-400 left-[75%] top-[45%] rotate-45" style="width: 10px; height: 10px; border-radius: 2px;"></div>
+<div class="celebration-particle bg-primary left-[50%] top-[5%]" style="width: 6px; height: 6px; border-radius: 50%;"></div>
+</div>
+<!-- Success Illustration & Header -->
+<div class="flex flex-col px-4 py-8 relative z-10">
+<div class="flex flex-col items-center gap-6">
+<!-- Large Checkmark Icon -->
+<div class="w-24 h-24 bg-primary/20 rounded-full flex items-center justify-center animate-pulse">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-white text-4xl font-bold">check</span>
+</div>
+</div>
+<div class="flex max-w-[480px] flex-col items-center gap-2">
+<p class="text-[#0d1b10] dark:text-white text-2xl font-extrabold leading-tight tracking-[-0.015em] text-center">Paiement Réussi !</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal max-w-[300px] text-center">Votre transaction a été traitée avec succès et votre campagne est maintenant active.</p>
+</div>
+</div>
+</div>
+<!-- Transaction Details Section -->
+<div class="px-4 mt-4">
+<div class="bg-white dark:bg-background-dark/50 border border-gray-100 dark:border-gray-800 rounded-xl overflow-hidden shadow-sm">
+<h3 class="text-[#0d1b10] dark:text-white text-sm font-bold leading-tight tracking-tight px-4 pb-2 pt-4 uppercase opacity-50">Détails de la transaction</h3>
+<div class="p-4 space-y-1">
+<div class="flex justify-between items-center py-2">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">Montant</p>
+<p class="text-[#0d1b10] dark:text-primary text-lg font-extrabold leading-normal text-right">49.99 €</p>
+</div>
+<div class="w-full h-px bg-gray-50 dark:bg-gray-800 my-1"></div>
+<div class="flex justify-between items-center py-2">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">Service</p>
+<p class="text-[#0d1b10] dark:text-white text-sm font-bold leading-normal text-right">Campagne Influence - Premium</p>
+</div>
+<div class="flex justify-between items-center py-2">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">Date</p>
+<p class="text-[#0d1b10] dark:text-white text-sm font-normal leading-normal text-right">24 Octobre 2023, 14:30</p>
+</div>
+<div class="flex justify-between items-center py-2">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium leading-normal">Référence</p>
+<p class="text-[#0d1b10] dark:text-white text-sm font-mono font-normal leading-normal text-right">#TRX-99281-IH</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Spacer -->
+<div class="flex-1"></div>
+<!-- Action Buttons -->
+<div class="p-4 pb-8 space-y-3 relative z-10">
+<div class="flex flex-col gap-3 w-full max-w-[480px] mx-auto">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-[#0d1b10] text-base font-extrabold leading-normal tracking-tight w-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
+<span class="truncate">Retour au Dashboard</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-[#0d1b10] dark:text-white text-base font-bold leading-normal tracking-tight w-full hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined mr-2 text-xl">download</span>
+<span class="truncate">Télécharger la facture</span>
+</button>
+</div>
+</div>
+<!-- iPhone Home Indicator Spacer -->
+<div class="h-6 w-full flex justify-center items-end pb-2">
+<div class="w-32 h-1.5 bg-gray-300 dark:bg-gray-700 rounded-full"></div>
+</div>
+</main>
+</body></html>

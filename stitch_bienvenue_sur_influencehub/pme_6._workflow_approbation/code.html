@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Workflow d'Approbation - InfluenceHub PME</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Workflow</h2>
+        <div class="flex w-10 items-center justify-end"></div>
+    </div>
+
+    <!-- Workflow Steps -->
+    <div class="px-4 pt-4">
+        <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+            <h3 class="text-base font-bold text-gray-900 dark:text-white mb-4">Étapes d'Approbation</h3>
+            <div class="space-y-4">
+                <div class="flex items-start gap-3">
+                    <div class="size-8 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-sm font-bold text-gray-900 dark:text-white">Création</p>
+                        <p class="text-xs text-gray-500">Par: Marie Leroi • 10:00</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="size-8 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-blue-600 text-sm">schedule</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-sm font-bold text-gray-900 dark:text-white">Validation Budget</p>
+                        <p class="text-xs text-gray-500">En attente: Jean Dupont</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="size-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-gray-400 text-sm">radio_button_unchecked</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="text-sm font-bold text-gray-400">Approbation Directeur</p>
+                        <p class="text-xs text-gray-400">En attente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pending Approvals -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">En Attente</h3>
+        <div class="space-y-3">
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-blue-200 dark:border-blue-900/30">
+                <p class="text-sm font-bold text-gray-900 dark:text-white mb-1">Summer Vibes 2024</p>
+                <p class="text-xs text-gray-500 mb-3">Budget: €5,000 • En attente de validation</p>
+                <div class="flex gap-2">
+                    <button class="flex-1 bg-green-600 text-white text-xs font-bold py-2 rounded-lg">Approuver</button>
+                    <button class="flex-1 bg-red-600 text-white text-xs font-bold py-2 rounded-lg">Rejeter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">grid_view</span>
+            <span class="text-[10px] font-medium">Accueil</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">campaign</span>
+            <span class="text-[10px] font-medium">Campagnes</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span class="text-[10px] font-medium">Messages</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">analytics</span>
+            <span class="text-[10px] font-medium">Stats</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

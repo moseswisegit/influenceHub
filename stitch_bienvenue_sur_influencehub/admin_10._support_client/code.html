@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Support Client - InfluenceHub Admin</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Support Client</h2>
+        <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-[#0d131b] dark:text-white">
+                <span class="material-symbols-outlined text-[24px]">filter_list</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="px-4 pt-4 flex gap-3">
+        <div class="flex-1 bg-white dark:bg-gray-800 rounded-xl p-4 border border-orange-200 dark:border-orange-900/30">
+            <p class="text-xs text-gray-500 mb-1">En attente</p>
+            <p class="text-2xl font-bold text-orange-600">24</p>
+        </div>
+        <div class="flex-1 bg-white dark:bg-gray-800 rounded-xl p-4 border border-blue-200 dark:border-blue-900/30">
+            <p class="text-xs text-gray-500 mb-1">En cours</p>
+            <p class="text-2xl font-bold text-blue-600">12</p>
+        </div>
+        <div class="flex-1 bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+            <p class="text-xs text-gray-500 mb-1">Résolus</p>
+            <p class="text-2xl font-bold text-green-600">1,234</p>
+        </div>
+    </div>
+
+    <!-- Tickets List -->
+    <div class="px-4 pt-4 space-y-3">
+        <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border-2 border-orange-300 dark:border-orange-900/50">
+            <div class="flex items-start gap-3">
+                <div class="size-12 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-orange-600">support_agent</span>
+                </div>
+                <div class="flex-1">
+                    <div class="flex items-center justify-between mb-1">
+                        <p class="text-sm font-bold text-gray-900 dark:text-white">Problème de paiement</p>
+                        <span class="px-2 py-0.5 rounded-full bg-orange-100 text-orange-600 text-[10px] font-bold">Urgent</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-1">Par @marie_leroi • Ticket #1234</p>
+                    <p class="text-xs text-gray-700 dark:text-gray-300 mb-3">Je n'arrive pas à effectuer un paiement pour ma campagne...</p>
+                    <div class="flex gap-2">
+                        <button class="flex-1 bg-primary text-white text-xs font-bold py-2 rounded-lg">Prendre en charge</button>
+                        <button class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-xs font-bold py-2 rounded-lg">Voir détails</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-blue-200 dark:border-blue-900/30">
+            <div class="flex items-start gap-3">
+                <div class="size-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-blue-600">question_mark</span>
+                </div>
+                <div class="flex-1">
+                    <div class="flex items-center justify-between mb-1">
+                        <p class="text-sm font-bold text-gray-900 dark:text-white">Question sur les tarifs</p>
+                        <span class="px-2 py-0.5 rounded-full bg-blue-100 text-blue-600 text-[10px] font-bold">En cours</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mb-1">Par @alex_rivera • Ticket #1233</p>
+                    <p class="text-xs text-gray-700 dark:text-gray-300 mb-3">Assigné à: Support Team</p>
+                    <div class="flex gap-2">
+                        <button class="flex-1 bg-primary text-white text-xs font-bold py-2 rounded-lg">Répondre</button>
+                        <button class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 text-xs font-bold py-2 rounded-lg">Voir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">dashboard</span>
+            <span class="text-[10px] font-medium">Dashboard</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">people</span>
+            <span class="text-[10px] font-medium">Utilisateurs</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">shield</span>
+            <span class="text-[10px] font-medium">Modération</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-primary">
+            <span class="material-symbols-outlined fill-1">settings</span>
+            <span class="text-[10px] font-bold">Réglages</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

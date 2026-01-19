@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestion des Contrats - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-20 bg-white/80 dark:bg-background-dark/80 ios-blur px-4 pt-4 pb-2">
+<div class="flex items-center justify-between h-12">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100 cursor-pointer">arrow_back_ios</span>
+<h1 class="text-xl font-bold tracking-tight">Contrats</h1>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center size-10 rounded-full bg-slate-100 dark:bg-slate-800 text-[#0d131b] dark:text-white">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Scrollable Content Area -->
+<div class="flex-1 overflow-y-auto pb-20">
+<!-- SegmentedButtons -->
+<div class="px-4 py-4">
+<div class="flex h-11 items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">En attente</span>
+<input checked="" class="hidden" name="filter" type="radio" value="Pending"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Actifs</span>
+<input class="hidden" name="filter" type="radio" value="Active"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Archivés</span>
+<input class="hidden" name="filter" type="radio" value="Archived"/>
+</label>
+</div>
+</div>
+<!-- List Section -->
+<div class="space-y-1">
+<!-- Pending Contract Item 1 -->
+<div class="group px-4 py-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined fill-[1]">description</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-bold text-sm text-slate-900 dark:text-slate-100">Contrat Partenariat - BrandX</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">Signataires: BrandX, Influenceur A</p>
+<span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">pending</span> Signature requise
+                            </span>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white text-xs font-bold py-2 px-4 rounded-lg shadow-sm transition-transform active:scale-95">
+                        Signer
+                    </button>
+</div>
+<!-- Pending Contract Item 2 -->
+<div class="group px-4 py-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined fill-[1]">description</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-bold text-sm text-slate-900 dark:text-slate-100">NDA - Campagne Été 2024</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">Signataires: TechCorp • 14 Oct 2023</p>
+<span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">pending</span> Signature requise
+                            </span>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white text-xs font-bold py-2 px-4 rounded-lg shadow-sm transition-transform active:scale-95">
+                        Signer
+                    </button>
+</div>
+<!-- Active Section Label -->
+<div class="px-4 py-3 bg-slate-50 dark:bg-slate-800/30">
+<p class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest">Contrats Récents</p>
+</div>
+<!-- Active Item 1 -->
+<div class="group px-4 py-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined fill-[1]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-bold text-sm text-slate-900 dark:text-slate-100">Accord de Diffusion - LuxeApp</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">Validité: Jusqu'au 20 Dec 2024</p>
+<span class="text-[10px] font-bold text-green-600 dark:text-green-400 uppercase tracking-wider mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Actif
+                            </span>
+</div>
+</div>
+<button class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold py-2 px-3 rounded-lg flex items-center gap-1 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-sm">download</span> PDF
+                    </button>
+</div>
+<!-- Active Item 2 -->
+<div class="group px-4 py-3 flex items-center justify-between border-b border-slate-100 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined fill-[1]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-bold text-sm text-slate-900 dark:text-slate-100">Contrat Cadre - Agence Z</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1">Signé le 05 Oct 2023</p>
+<span class="text-[10px] font-bold text-green-600 dark:text-green-400 uppercase tracking-wider mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span> Actif
+                            </span>
+</div>
+</div>
+<button class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold py-2 px-3 rounded-lg flex items-center gap-1 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-sm">download</span> PDF
+                    </button>
+</div>
+<!-- Info Card -->
+<div class="m-4 p-4 rounded-2xl bg-primary/5 border border-primary/10 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">info</span>
+<div>
+<p class="text-xs font-bold text-primary mb-1">Stockage Sécurisé</p>
+<p class="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">Tous vos documents sont chiffrés et stockés sur des serveurs conformes RGPD. Vous pouvez révoquer les accès à tout moment.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Bar (iOS Style) -->
+<div class="absolute bottom-0 left-0 right-0 h-20 bg-white/90 dark:bg-background-dark/90 ios-blur border-t border-slate-200 dark:border-slate-800 px-8 flex justify-between items-center z-30 pb-4">
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined fill-[1]">description</span>
+<span class="text-[10px] font-bold">Contrats</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">handshake</span>
+<span class="text-[10px] font-medium">Partenaires</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</div>
+</div>
+</div>
+</body></html>

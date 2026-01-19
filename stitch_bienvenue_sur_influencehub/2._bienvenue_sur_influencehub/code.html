@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Bienvenue</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#136dec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101822",
+              },
+              fontFamily: {
+                "display": ["Manrope", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col items-center justify-between overflow-x-hidden">
+<!-- Top Navigation / Logo Area -->
+<div class="w-full flex items-center justify-center p-6 bg-transparent">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="hub">hub</span>
+<h2 class="text-[#0d131b] dark:text-slate-50 text-xl font-extrabold leading-tight tracking-[-0.015em]">InfluenceHub</h2>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 w-full max-w-[480px] flex flex-col items-center">
+<!-- Hero Visual Section -->
+<div class="w-full px-6 py-4">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl shadow-primary/10">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Modern office meeting with professional brand creators" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBvkrmYehY7hUaI80pfYjkNUST6zWjBimwVKG7ctxHshEKeKf5uzeJoI71ZF9Zb7TFNUk-wye-QgsywnZj3DZSDsHB9xLW1zeGBGc_am9o5H6nNgw4SOhSlUnptWKulb4TBt7MCyoT5EnDth5EbRoaZaJUoeXE8mf25bZk104J8Qpr2ponO5TQSdDIUjj4Jqm0eChJytKOU9_A-bfTQd2_wTWTe1UUeFkC3T2_DTDZMTok8jxxP_Neso8iD8Pkx-HjamgZEBs_MUzE');">
+</div>
+<!-- Gradient overlay for text legibility if needed later -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+</div>
+</div>
+<!-- Text Section -->
+<div class="px-8 pt-8 pb-4 text-center">
+<h1 class="text-[#0d131b] dark:text-slate-50 tracking-tight text-[32px] font-extrabold leading-[1.15] mb-4">
+                Boostez votre visibilité avec le marketing d'influence
+            </h1>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-base font-normal leading-relaxed">
+                Connectez-vous avec les meilleurs créateurs pour propulser votre marque vers de nouveaux sommets.
+            </p>
+</div>
+</main>
+<!-- Bottom Actions Section (Safe Area focus) -->
+<footer class="w-full max-w-[480px] p-6 pb-12 space-y-4">
+<!-- Primary Action -->
+<div class="flex w-full">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 flex-1 bg-primary text-white text-lg font-bold leading-normal tracking-wide active:scale-[0.98] transition-transform">
+<span class="truncate">S'inscrire</span>
+</button>
+</div>
+<!-- Secondary Action -->
+<div class="w-full text-center">
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-medium">
+                Déjà un compte ? 
+                <a class="text-primary font-bold hover:underline underline-offset-4 ml-1" href="#">Se connecter</a>
+</p>
+</div>
+</footer>
+<!-- Bottom Indicator Decoration for iOS feel -->
+<div class="h-1.5 w-32 bg-slate-300 dark:bg-slate-700 rounded-full mb-2 opacity-30"></div>
+</body></html>

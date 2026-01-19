@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Gestion des Budgets - InfluenceHub PME</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Gestion Budgets</h2>
+        <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary text-white">
+                <span class="material-symbols-outlined text-[24px]">add</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Budget Overview -->
+    <div class="px-4 pt-4">
+        <div class="bg-gradient-to-br from-primary to-blue-600 rounded-xl p-5 text-white">
+            <p class="text-sm opacity-90 mb-1">Budget total alloué</p>
+            <p class="text-3xl font-bold mb-2">€25,000</p>
+            <div class="flex items-center justify-between">
+                <p class="text-sm opacity-90">Dépensé: €18,450</p>
+                <p class="text-sm font-bold">Restant: €6,550</p>
+            </div>
+            <div class="mt-3 w-full bg-white/20 rounded-full h-2">
+                <div class="bg-white rounded-full h-2" style="width: 74%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Budgets List -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Budgets par Campagne</h3>
+        <div class="space-y-3">
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <div class="flex items-center justify-between mb-2">
+                    <div>
+                        <p class="text-base font-bold text-gray-900 dark:text-white">Summer Vibes 2024</p>
+                        <p class="text-xs text-gray-500">Budget: €5,000</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-green-100 text-green-600 text-xs font-bold">Actif</span>
+                </div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-sm text-gray-600 dark:text-gray-400">Dépensé</span>
+                    <span class="text-sm font-bold text-gray-900 dark:text-white">€3,200 (64%)</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                    <div class="bg-green-500 h-2 rounded-full" style="width: 64%"></div>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <div class="flex items-center justify-between mb-2">
+                    <div>
+                        <p class="text-base font-bold text-gray-900 dark:text-white">Lancement Tech 2.0</p>
+                        <p class="text-xs text-gray-500">Budget: €8,000</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-bold">En cours</span>
+                </div>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-sm text-gray-600 dark:text-gray-400">Dépensé</span>
+                    <span class="text-sm font-bold text-gray-900 dark:text-white">€6,800 (85%)</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                    <div class="bg-orange-500 h-2 rounded-full" style="width: 85%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-primary">
+            <span class="material-symbols-outlined fill-1">grid_view</span>
+            <span class="text-[10px] font-bold">Accueil</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">campaign</span>
+            <span class="text-[10px] font-medium">Campagnes</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span class="text-[10px] font-medium">Messages</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">analytics</span>
+            <span class="text-[10px] font-medium">Stats</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

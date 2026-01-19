@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-24">
+<!-- TopAppBar Component -->
+<div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="Corporate logo of the SME" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAyGKIAUIJIhj2muCpH6IvR-YJnzEWn6YQHfgaSKOhlpr5EzVZi7LW53F8_YmwPiHmcIBAM-CFCHsSTFYVq99V34b9fnaemtweqcz1zPwJspTDY3VmXPC9PXEtSsvbm0KcHVwIggJz6ZlIx8ZsoJFlFbVDtOUr1m4ESCw7RVzCmPsdmNX-W57YOnTILmpYCD6vwFRcnPhQgZ0ZOdXPHy0qaEuHwuNFAJ2b7l2VU1eF46hdlJ0SfJ1HyXl7whwxDk5hFnTVSIMcdSWE");'></div>
+</div>
+<div class="flex-1 px-2">
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">InfluenceHub</p>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Tableau de Bord</h2>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-gray-100 dark:bg-gray-800 text-[#0d131b] dark:text-white">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+</button>
+</div>
+</div>
+<!-- Greeting Section -->
+<div class="px-4 pt-6 pb-2">
+<h1 class="text-2xl font-bold text-[#0d131b] dark:text-white">Bonjour, TechStyle Co. 👋</h1>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Voici ce qui se passe aujourd'hui.</p>
+</div>
+<!-- Stats Component -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">campaign</span>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal">Campagnes Actives</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">4</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">groups</span>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal">Candidats</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">128</p>
+</div>
+</div>
+<!-- SingleButton Component (Create Campaign) -->
+<div class="flex px-4 py-2">
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-white gap-3 shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+<span class="text-base font-bold leading-normal tracking-[0.015em]">Créer une Campagne</span>
+</button>
+</div>
+<!-- SectionHeader Component -->
+<div class="flex items-center justify-between px-4 pt-6">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Campagnes en cours</h3>
+<button class="text-primary text-sm font-semibold">Voir tout</button>
+</div>
+<!-- Card Component (Campaigns) -->
+<div class="space-y-1">
+<div class="p-4">
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-gray-800 p-4 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex flex-[2_2_0px] flex-col justify-between py-1">
+<div class="flex flex-col gap-1">
+<span class="px-2 py-0.5 rounded-full bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-[10px] font-bold uppercase tracking-wider w-fit">Active</span>
+<p class="text-[#0d131b] dark:text-white text-base font-bold leading-tight">Summer Vibes 2024</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal">32 candidatures en attente</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-9 px-4 bg-gray-100 dark:bg-gray-700 text-[#0d131b] dark:text-white text-sm font-bold w-fit mt-3">
+<span>Voir détails</span>
+</button>
+</div>
+<div class="w-32 bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Influencer wearing summer clothing for campaign" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPjX04L2_VlUM5OjR6JRmZs5L7eIDtGc_s8SnCaW-ieIzl0vkgCyaYFREhgvIN8zDQEvLh_hoCf_OxH3KaLGCNnCCibWSkUEHQkp46udGUc2RbSXcbIwkV8kSkqtwFEHIzeh8i4etR35n5skv9l5UhLGQVyZx-B9Jr5HC7r1eXYPG6K6HznORgq-drrh4V3rT1E1ngng-NC_vrLhJhCFCADVmLl7jTRzIShbHcwILzmvQpbkZGfLb2kbSIQMUybVUwdaHW3vhLxs8");'></div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-gray-800 p-4 shadow-sm border border-gray-100 dark:border-gray-700 opacity-90">
+<div class="flex flex-[2_2_0px] flex-col justify-between py-1">
+<div class="flex flex-col gap-1">
+<span class="px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider w-fit">En attente</span>
+<p class="text-[#0d131b] dark:text-white text-base font-bold leading-tight">Lancement Tech 2.0</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal">Débute le 15 sept.</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-9 px-4 bg-gray-100 dark:bg-gray-700 text-[#0d131b] dark:text-white text-sm font-bold w-fit mt-3">
+<span>Gérer</span>
+</button>
+</div>
+<div class="w-32 bg-center bg-no-repeat aspect-square bg-cover rounded-lg grayscale" data-alt="Abstract technology background pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAALFStEx3zRuimZAJMGKyxSHfh9xVytM__Q7Nu97V72zAccO3wdj4qNOLwulrTOkbWXKaUSrx775kTiqJDWlDo7RREkHPHQXEeE9e7S9dtGKiPHYMpItZLLwlRv_Dv_xmzaDYfb3TIMt8kJXE46IdQ9-lgHoCLCnmPTnd9gc7WvrPu8HMRUuk2pMdg7oJk1JlCNCoCsQgxxa-OaG4PQ8ewIt1yKdNw82uIHDpHspYy_neHKIGBrdvhZqa4vGXBamrfM1dfbtCfSDk");'></div>
+</div>
+</div>
+</div>
+<!-- Latest Messages Section (Custom generated based on requirements) -->
+<div class="px-4 pt-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Messages récents</h3>
+<span class="bg-red-500 text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold">3 nouveaux</span>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-700 shadow-sm">
+<!-- Message Item 1 -->
+<div class="flex items-center gap-4 p-4 border-b border-gray-50 dark:border-gray-700">
+<div class="relative">
+<div class="size-12 rounded-full bg-cover bg-center border border-gray-200" data-alt="Profile of influencer Marie L." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAI3dusYT0OfXjTnccrzFE5SmVRh-DSD2y5U7IMQw1tlaxCwQ0ojwgBVheE8VcHIghxHxxt1VCYDFve83-4wESgLeAM-W0chBkviaBrbuP59IXdAy2Xh6i_15u_IHo9HAEUQlZMQVXCW7CvcBR5LiYE-9SnjR4uefsdjsVY-bdRCnOcF7snEasXfsDdWlWMD1JYXcmJtCzSL-ip1pI_4QoRRk6Ju-RntwtWu86bscJvNJHqCh1PwSHgQEbI5uvs9JBvTGJ03M9tdw4');"></div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 border-2 border-white dark:border-gray-800 rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h4 class="text-sm font-bold text-gray-900 dark:text-white truncate">Marie L.</h4>
+<span class="text-[10px] text-gray-400">2m ago</span>
+</div>
+<p class="text-xs text-primary font-medium truncate">J'ai bien reçu le colis, hâte de...</p>
+</div>
+</div>
+<!-- Message Item 2 -->
+<div class="flex items-center gap-4 p-4 border-b border-gray-50 dark:border-gray-700">
+<div class="size-12 rounded-full bg-cover bg-center border border-gray-200" data-alt="Profile of influencer Alex K." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBulnnA8ixW_ODrwz4eVELKv0rHnk0ZWgagH8ZIFMCettzcsb-bNbb7E_dgPXJE9b5pL1Z2QDN3Tm2pNafYvCJf3YNf0gdCsdqBccf4598lHVWF8hh2M88V9vzjOhFkanYYi8DGg23L5D5GtmUHQuojPC_oOT2Wvx6JhnyNONR2ZZHAZ861cfgJLvT0ciT5y-ZZw1yUIpgp9wkQDCyV17GOOgELl9tZBXsSghumwpuV7TPM3LDt_qIYvljsjIVWAHblwdTzYedwO04');"></div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h4 class="text-sm font-bold text-gray-900 dark:text-white truncate">Alex K.</h4>
+<span class="text-[10px] text-gray-400">1h ago</span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Merci pour les informations complém...</p>
+</div>
+</div>
+<!-- Message Item 3 -->
+<div class="flex items-center gap-4 p-4">
+<div class="size-12 rounded-full bg-cover bg-center border border-gray-200" data-alt="Profile of influencer Sarah J." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA4U7iH2VUwBcJgnIpzQ-4CoMTXuzoQ3BWdD4JowKr4lqvE0xPHQYjyJnHP6zvUErpFwm0mACJD8ibUBEYWKWVMqrUCw3ZuuV8E3spuVzirT1l1NGAThYKcyKMZG-GjPcs1hg2MKgoO3FHZ_j7dWzsFQ9qHpiCyn0nliEkcE--RAV201JlSoNMnFtC4n-FrWGuHkqBABc3ZstofkqEeuOBNgLOdObxSNvTti580O1mC-O-4qsj4QNR5dJ0qktjcZDNB6YRknFBZyPw');"></div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline">
+<h4 class="text-sm font-bold text-gray-900 dark:text-white truncate">Sarah J.</h4>
+<span class="text-[10px] text-gray-400">3h ago</span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 truncate">Est-ce que je peux modifier le script ?</p>
+</div>
+</div>
+</div>
+</div>
+<!-- iOS Bottom Tab Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined fill-1">grid_view</span>
+<span class="text-[10px] font-bold">Accueil</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-[10px] font-medium">Campagnes</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-medium">Messages</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Stats</span>
+</button>
+</div>
+</div>
+</body></html>

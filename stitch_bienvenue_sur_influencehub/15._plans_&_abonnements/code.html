@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Plans &amp; Abonnements</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#136dec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101822",
+              },
+              fontFamily: {
+                "display": ["Manrope"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-size: 24px; vertical-align: middle; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d131b] dark:text-slate-50">
+<div class="relative flex min-h-screen w-full flex-col max-w-[480px] mx-auto overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Plans &amp; Abonnements</h2>
+<div class="size-12 shrink-0"></div>
+</div>
+<!-- HeadlineText -->
+<h3 class="tracking-light text-2xl font-bold leading-tight px-4 text-center pb-2 pt-5">Choisissez votre forfait</h3>
+<!-- BodyText -->
+<p class="text-[#4c6c9a] dark:text-slate-400 text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">Boostez votre visibilité et vos revenus sur InfluenceHub</p>
+<!-- SegmentedButtons (Role Selection) -->
+<div class="flex px-4 py-3">
+<div class="flex h-11 flex-1 items-center justify-center rounded-xl bg-[#e7ecf3] dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-[#0d131b] dark:has-[:checked]:text-white text-[#4c6c9a] text-sm font-semibold leading-normal">
+<span class="truncate">Influenceur</span>
+<input checked="" class="invisible w-0" name="role-selector" type="radio" value="Influencer"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-[#0d131b] dark:has-[:checked]:text-white text-[#4c6c9a] text-sm font-semibold leading-normal">
+<span class="truncate">Marque</span>
+<input class="invisible w-0" name="role-selector" type="radio" value="Brand"/>
+</label>
+</div>
+</div>
+<!-- ActionPanel (Billing Toggle) -->
+<div class="px-4 py-2">
+<div class="flex flex-row items-center justify-between gap-4 rounded-xl border border-[#cfd9e7] dark:border-slate-700 bg-white dark:bg-slate-900 p-5">
+<div class="flex flex-col gap-1">
+<p class="text-base font-bold leading-tight">Facturation annuelle</p>
+<p class="text-primary text-sm font-semibold leading-normal">Économisez 20%</p>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7ecf3] dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- Pricing Cards Stack -->
+<div class="flex flex-col gap-6 p-4">
+<!-- Free Plan -->
+<div class="flex flex-col rounded-xl border border-[#cfd9e7] dark:border-slate-700 bg-white dark:bg-slate-900 p-6 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="text-lg font-bold">Gratuit</h4>
+<p class="text-sm text-[#4c6c9a] dark:text-slate-400">Pour débuter</p>
+</div>
+<div class="text-2xl font-black">€0<span class="text-sm font-normal text-[#4c6c9a]">/mois</span></div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span class="text-sm">Profil de base</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span class="text-sm">3 propositions / mois</span>
+</div>
+<div class="flex items-center gap-3 opacity-40">
+<span class="material-symbols-outlined text-sm">cancel</span>
+<span class="text-sm">Statistiques avancées</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-lg font-bold text-sm bg-[#e7ecf3] dark:bg-slate-800 text-[#0d131b] dark:text-white">Plan actuel</button>
+</div>
+<!-- Premium Plan (Highlighted) -->
+<div class="flex flex-col rounded-xl border-2 border-primary bg-white dark:bg-slate-900 p-6 shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider">Populaire</div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="text-lg font-bold">Premium</h4>
+<p class="text-sm text-[#4c6c9a] dark:text-slate-400">Croissance rapide</p>
+</div>
+<div class="text-2xl font-black text-primary">€19<span class="text-sm font-normal text-[#4c6c9a]">/mois</span></div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span class="text-sm font-medium">Badge vérifié</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span class="text-sm font-medium">Propositions illimitées</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span class="text-sm font-medium">Analyses d'audience</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span class="text-sm font-medium">Support prioritaire</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-lg font-bold text-sm bg-primary text-white shadow-lg shadow-primary/30">Passer au Premium</button>
+</div>
+<!-- Pro Plan -->
+<div class="flex flex-col rounded-xl border border-[#cfd9e7] dark:border-slate-700 bg-white dark:bg-slate-900 p-6 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h4 class="text-lg font-bold">Business Pro</h4>
+<p class="text-sm text-[#4c6c9a] dark:text-slate-400">Agences &amp; Experts</p>
+</div>
+<div class="text-2xl font-black">€49<span class="text-sm font-normal text-[#4c6c9a]">/mois</span></div>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span class="text-sm">Tout ce qui est en Premium</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span class="text-sm">Account Manager dédié</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+<span class="text-sm">Accès API complet</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-lg font-bold text-sm bg-[#e7ecf3] dark:bg-slate-800 text-[#0d131b] dark:text-white">Contacter l'équipe</button>
+</div>
+</div>
+<!-- Footer Links -->
+<div class="mt-4 pb-12 px-4 text-center">
+<button class="text-primary text-sm font-semibold mb-6">Restaurer mes achats</button>
+<div class="flex justify-center gap-4 text-xs text-[#4c6c9a] dark:text-slate-500">
+<a class="underline" href="#">Conditions d'utilisation</a>
+<a class="underline" href="#">Politique de confidentialité</a>
+</div>
+<p class="mt-6 text-[10px] text-[#4c6c9a] px-8 leading-relaxed">
+                Le paiement sera débité de votre compte iTunes à la confirmation de l'achat. L'abonnement se renouvelle automatiquement sauf si le renouvellement automatique est désactivé au moins 24 heures avant la fin de la période en cours.
+            </p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-pure": "#ffffff",
+                        "surface-light": "#f8fafc",
+                        "border-light": "#e2e8f0",
+                        "text-main": "#0f172a",
+                        "text-muted": "#64748b"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #ffffff;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-pure text-text-main font-display antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto bg-background-pure">
+<header class="flex items-center bg-white/80 backdrop-blur-md p-4 pb-2 justify-between sticky top-0 z-20">
+<button class="text-text-main flex size-10 items-center justify-center rounded-full active:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined !text-[20px]">arrow_back_ios</span>
+</button>
+<h2 class="text-text-main text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Centre d'Aide</h2>
+</header>
+<main class="flex-1 overflow-y-auto pb-32 hide-scrollbar">
+<div class="px-4 py-4">
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none text-text-muted">
+<span class="material-symbols-outlined !text-[22px]">search</span>
+</div>
+<input class="block w-full p-4 pl-12 text-sm text-text-main border-none bg-surface-light rounded-2xl focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all placeholder:text-text-muted/70 font-medium shadow-sm" placeholder="Comment pouvons-nous vous aider ?" type="text"/>
+</div>
+</div>
+<div class="px-4 pt-4 pb-3 flex justify-between items-center">
+<h3 class="text-text-main text-[17px] font-bold">Catégories</h3>
+<button class="text-primary text-sm font-semibold">Voir tout</button>
+</div>
+<div class="grid grid-cols-2 gap-4 px-4">
+<button class="flex flex-col gap-3 rounded-2xl border border-border-light bg-white p-5 items-start transition-all active:scale-[0.97] active:bg-slate-50 shadow-sm text-left">
+<div class="bg-blue-50 p-2.5 rounded-xl text-primary">
+<span class="material-symbols-outlined !text-[24px]">payments</span>
+</div>
+<h2 class="text-text-main text-[14px] font-bold leading-tight">Paiements &amp;<br/>Facturation</h2>
+</button>
+<button class="flex flex-col gap-3 rounded-2xl border border-border-light bg-white p-5 items-start transition-all active:scale-[0.97] active:bg-slate-50 shadow-sm text-left">
+<div class="bg-blue-50 p-2.5 rounded-xl text-primary">
+<span class="material-symbols-outlined !text-[24px]">campaign</span>
+</div>
+<h2 class="text-text-main text-[14px] font-bold leading-tight">Campagnes &amp;<br/>Missions</h2>
+</button>
+<button class="flex flex-col gap-3 rounded-2xl border border-border-light bg-white p-5 items-start transition-all active:scale-[0.97] active:bg-slate-50 shadow-sm text-left">
+<div class="bg-blue-50 p-2.5 rounded-xl text-primary">
+<span class="material-symbols-outlined !text-[24px]">account_circle</span>
+</div>
+<h2 class="text-text-main text-[14px] font-bold leading-tight">Mon Compte &amp;<br/>Profil</h2>
+</button>
+<button class="flex flex-col gap-3 rounded-2xl border border-border-light bg-white p-5 items-start transition-all active:scale-[0.97] active:bg-slate-50 shadow-sm text-left">
+<div class="bg-blue-50 p-2.5 rounded-xl text-primary">
+<span class="material-symbols-outlined !text-[24px]">verified_user</span>
+</div>
+<h2 class="text-text-main text-[14px] font-bold leading-tight">Sécurité &amp;<br/>Badges</h2>
+</button>
+</div>
+<div class="px-4 pt-8 pb-3">
+<h3 class="text-text-main text-[17px] font-bold">Questions fréquentes</h3>
+</div>
+<div class="px-4 space-y-3">
+<div class="flex items-center justify-between p-4 bg-white rounded-xl border border-border-light active:bg-slate-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary/60 !text-[20px]">help_outline</span>
+<p class="text-text-main text-[14px] font-semibold">Comment retirer mes gains ?</p>
+</div>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors !text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-white rounded-xl border border-border-light active:bg-slate-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary/60 !text-[20px]">help_outline</span>
+<p class="text-text-main text-[14px] font-semibold">Ma campagne est-elle éligible ?</p>
+</div>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors !text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-white rounded-xl border border-border-light active:bg-slate-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary/60 !text-[20px]">help_outline</span>
+<p class="text-text-main text-[14px] font-semibold">Modifier mes infos de virement</p>
+</div>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors !text-[20px]">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-white rounded-xl border border-border-light active:bg-slate-50 transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary/60 !text-[20px]">help_outline</span>
+<p class="text-text-main text-[14px] font-semibold">Statut de mon compte suspendu</p>
+</div>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors !text-[20px]">chevron_right</span>
+</div>
+</div>
+</main>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-white/90 backdrop-blur-lg border-t border-border-light pb-10">
+<button class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-4 rounded-2xl flex items-center justify-center gap-3 transition-all active:scale-[0.98] shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined !text-[22px]">forum</span>
+<span>Contacter le support</span>
+</button>
+<div class="flex items-center justify-center gap-2 mt-4 text-text-muted">
+<div class="size-2 rounded-full bg-green-500 animate-pulse"></div>
+<p class="text-xs font-medium">Réponse moyenne en moins de 2 heures</p>
+</div>
+</div>
+</div>
+
+</body></html>

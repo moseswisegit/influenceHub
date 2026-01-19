@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-switch:checked + .ios-switch-label {
+            background-color: #136dec;
+        }
+        .ios-switch:checked + .ios-switch-label::after {
+            transform: translateX(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-[430px] mx-auto min-h-screen bg-white dark:bg-[#0c121a] shadow-2xl relative">
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-4 h-16">
+<button class="p-2 -ml-2 text-primary">
+<span class="material-icons-outlined">arrow_back_ios</span>
+</button>
+<h1 class="text-lg font-bold">Sécurité</h1>
+<div class="w-10"></div>
+</div>
+</header>
+<main class="pb-20">
+<div class="p-6 text-center">
+<div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-icons-outlined text-primary text-4xl">verified_user</span>
+</div>
+<h2 class="text-xl font-bold mb-2">Protégez votre compte</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Gérez vos paramètres de sécurité pour assurer la protection de vos données InfluenceHub.</p>
+</div>
+<section class="mt-4">
+<div class="px-6 mb-2">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Authentification</h3>
+</div>
+<div class="bg-white dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-icons-outlined text-slate-400">lock</span>
+<span class="font-medium">Changer le mot de passe</span>
+</div>
+<span class="material-icons-outlined text-slate-300">chevron_right</span>
+</div>
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-icons-outlined text-primary">security</span>
+<div>
+<span class="font-medium block">Double authentification (2FA)</span>
+<span class="text-xs text-slate-500">Sécurité renforcée par SMS ou App</span>
+</div>
+</div>
+<div class="relative inline-block w-12 h-6">
+<input checked="" class="hidden ios-switch" id="2fa-toggle" type="checkbox"/>
+<label class="ios-switch-label absolute cursor-pointer top-0 left-0 right-0 bottom-0 bg-slate-200 dark:bg-slate-700 transition-all duration-300 rounded-full after:content-[''] after:absolute after:w-5 after:h-5 after:bg-white after:rounded-full after:top-0.5 after:left-0.5 after:transition-transform after:duration-300" for="2fa-toggle"></label>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<div class="px-6 mb-2 flex justify-between items-end">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Sessions Actives</h3>
+<button class="text-xs font-semibold text-primary">Se déconnecter partout</button>
+</div>
+<div class="bg-white dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-4 px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons-outlined text-slate-600 dark:text-slate-300">smartphone</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<span class="font-semibold">iPhone 15 Pro</span>
+<span class="text-[10px] bg-green-100 text-green-700 px-1.5 py-0.5 rounded font-bold uppercase">Cette session</span>
+</div>
+<p class="text-xs text-slate-500">Paris, France • En ligne maintenant</p>
+</div>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons-outlined text-slate-600 dark:text-slate-300">laptop</span>
+</div>
+<div class="flex-1">
+<span class="font-semibold">MacBook Pro M2</span>
+<p class="text-xs text-slate-500">Lyon, France • Il y a 2 heures</p>
+</div>
+<button class="text-slate-400">
+<span class="material-icons-outlined">logout</span>
+</button>
+</div>
+<div class="flex items-center gap-4 px-6 py-4">
+<div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons-outlined text-slate-600 dark:text-slate-300">tablet_mac</span>
+</div>
+<div class="flex-1">
+<span class="font-semibold">iPad Air</span>
+<p class="text-xs text-slate-500">Marseille, France • 14 Janv 2024</p>
+</div>
+<button class="text-slate-400">
+<span class="material-icons-outlined">logout</span>
+</button>
+</div>
+</div>
+</section>
+<section class="mt-8 px-6">
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/10">
+<div class="flex gap-3">
+<span class="material-icons-outlined text-primary">info</span>
+<div>
+<h4 class="text-sm font-bold text-primary">Recommandation</h4>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
+                                Votre niveau de sécurité est "Excellent". Pensez à vérifier vos sessions actives régulièrement.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<div class="px-6 mb-2">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Plus d'options</h3>
+</div>
+<div class="bg-white dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-icons-outlined text-slate-400">history</span>
+<span class="font-medium">Historique de connexion</span>
+</div>
+<span class="material-icons-outlined text-slate-300">chevron_right</span>
+</div>
+<div class="flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-icons-outlined text-red-500">no_accounts</span>
+<span class="font-medium text-red-500">Supprimer mon compte</span>
+</div>
+<span class="material-icons-outlined text-slate-300">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 max-w-[430px] mx-auto bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-6 py-3">
+<div class="flex justify-between items-center">
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-icons-outlined">home</span>
+<span class="text-[10px] font-medium">Accueil</span>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-icons-outlined">analytics</span>
+<span class="text-[10px] font-medium">Stats</span>
+</div>
+<div class="flex flex-col items-center gap-1 opacity-50">
+<span class="material-icons-outlined">notifications</span>
+<span class="text-[10px] font-medium">Alertes</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-icons-outlined">settings</span>
+<span class="text-[10px] font-bold">Réglages</span>
+</div>
+</div>
+<div class="w-32 h-1 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mt-4 mb-1"></div>
+</nav>
+</div>
+</body></html>

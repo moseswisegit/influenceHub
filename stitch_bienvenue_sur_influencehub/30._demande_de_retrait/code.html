@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Demande de Retrait - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 transition-colors duration-300 min-h-screen">
+<div class="max-w-[480px] mx-auto bg-white dark:bg-background-dark min-h-screen flex flex-col relative overflow-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md flex items-center p-4 border-b border-slate-100 dark:border-slate-800">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-white">arrow_back_ios_new</span>
+</button>
+<h1 class="text-[#0d131b] dark:text-white text-lg font-bold flex-1 text-center pr-10">Demande de Retrait</h1>
+</header>
+<main class="flex-1 overflow-y-auto pb-32">
+<!-- Stats / Balance -->
+<div class="px-4 pt-6">
+<div class="bg-primary/5 dark:bg-primary/10 rounded-xl p-5 border border-primary/10">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium mb-1 uppercase tracking-wider">Solde disponible</p>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary">1.250.000</span>
+<span class="text-primary font-bold text-lg tracking-tight">CFA</span>
+</div>
+</div>
+</div>
+<!-- SectionHeader: Montant -->
+<div class="px-4 mt-8 mb-2">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Montant à retirer</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Saisissez le montant que vous souhaitez transférer.</p>
+</div>
+<!-- TextField -->
+<div class="px-4 py-2">
+<div class="relative group">
+<label class="flex flex-col">
+<div class="flex items-center bg-slate-50 dark:bg-slate-900 border border-[#cfd9e7] dark:border-slate-700 rounded-xl focus-within:ring-2 focus-within:ring-primary focus-within:border-primary transition-all overflow-hidden h-16">
+<input class="w-full bg-transparent border-none focus:ring-0 text-xl font-bold px-4 text-[#0d131b] dark:text-white placeholder:text-slate-300 dark:placeholder:text-slate-600" placeholder="0.00" type="number" value="500000"/>
+<div class="flex items-center justify-center px-4 bg-slate-100 dark:bg-slate-800 border-l border-[#cfd9e7] dark:border-slate-700">
+<span class="font-bold text-slate-600 dark:text-slate-400">CFA</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- SectionHeader: Méthode -->
+<div class="px-4 mt-8 mb-4">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Méthode de retrait</h3>
+</div>
+<!-- Payment Methods Cards -->
+<div class="px-4 space-y-3">
+<!-- Wave (Selected) -->
+<div class="relative p-4 rounded-xl border-2 border-primary bg-primary/5 dark:bg-primary/20 flex items-center justify-between cursor-pointer group transition-all">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-white dark:bg-slate-800 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">account_balance_wallet</span>
+</div>
+<div>
+<h4 class="font-bold text-[#0d131b] dark:text-white">Wave Mobile Money</h4>
+<p class="text-sm text-slate-500 dark:text-slate-300">+221 77 ••• •• 42</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm">check</span>
+</div>
+</div>
+<!-- Bank Account -->
+<div class="relative p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-center justify-between cursor-pointer hover:border-slate-300 dark:hover:border-slate-700 transition-all">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-slate-50 dark:bg-slate-800 flex items-center justify-center border border-slate-100 dark:border-slate-700">
+<span class="material-symbols-outlined text-slate-400 text-3xl">account_balance</span>
+</div>
+<div>
+<h4 class="font-bold text-[#0d131b] dark:text-white">Virement Bancaire</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Compte Société Générale</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full border border-slate-300 dark:border-slate-600"></div>
+</div>
+</div>
+<!-- Transaction Summary Breakdown -->
+<div class="mx-4 mt-8 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-800">
+<h4 class="text-sm font-bold text-slate-800 dark:text-slate-200 uppercase tracking-wide mb-4">Récapitulatif</h4>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-slate-600 dark:text-slate-400">
+<span class="text-sm">Sous-total</span>
+<span class="font-medium">500.000 CFA</span>
+</div>
+<div class="flex justify-between items-center text-slate-600 dark:text-slate-400">
+<span class="text-sm">Frais de transaction (1.5%)</span>
+<span class="font-medium">- 7.500 CFA</span>
+</div>
+<div class="pt-3 mt-3 border-t border-dashed border-slate-200 dark:border-slate-700 flex justify-between items-center">
+<span class="font-bold text-[#0d131b] dark:text-white">Montant net</span>
+<span class="text-xl font-extrabold text-primary">492.500 CFA</span>
+</div>
+</div>
+</div>
+<!-- Security Badge -->
+<div class="flex items-center justify-center gap-2 mt-6 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<p class="text-xs font-medium uppercase tracking-tighter">Transaction sécurisée SSL</p>
+</div>
+</main>
+<!-- Bottom CTA -->
+<div class="fixed bottom-0 left-0 right-0 max-w-[480px] mx-auto p-4 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-transform active:scale-[0.98]">
+<span class="material-symbols-outlined">send_money</span>
+                Confirmer le retrait
+            </button>
+<!-- Safe area for mobile devices -->
+<div class="h-4"></div>
+</div>
+</div>
+<!-- Background Pattern Decoration (Visual Only) -->
+<div class="fixed inset-0 pointer-events-none -z-10 opacity-30 dark:opacity-10">
+<div class="absolute top-[-10%] right-[-10%] w-[300px] h-[300px] rounded-full bg-primary/20 blur-[100px]"></div>
+<div class="absolute bottom-[10%] left-[-10%] w-[250px] h-[250px] rounded-full bg-primary/10 blur-[80px]"></div>
+</div>
+</body></html>

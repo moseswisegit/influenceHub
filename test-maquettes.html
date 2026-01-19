@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - Maquettes</title>
+    <script src="maquettes-data.js"></script>
+</head>
+<body>
+    <h1>Test de chargement des maquettes</h1>
+    <div id="result"></div>
+    <script>
+        if (typeof maquettes !== 'undefined') {
+            document.getElementById('result').innerHTML = 
+                '<p style="color: green;">✓ ' + maquettes.length + ' maquettes chargées avec succès !</p>' +
+                '<ul>';
+            maquettes.slice(0, 5).forEach(m => {
+                document.getElementById('result').innerHTML += '<li>' + m.name + ' - ' + m.path + '</li>';
+            });
+            document.getElementById('result').innerHTML += '</ul>';
+        } else {
+            document.getElementById('result').innerHTML = 
+                '<p style="color: red;">✗ Erreur : Les maquettes ne sont pas chargées</p>';
+        }
+    </script>
+</body>
+</html>

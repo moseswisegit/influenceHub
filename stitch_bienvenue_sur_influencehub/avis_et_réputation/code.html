@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#ffffff",
+                        "card-bg": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            min-height: max(884px, 100dvh);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white font-display text-gray-900">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-white max-w-[430px] mx-auto shadow-sm overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center bg-white/80 backdrop-blur-md p-4 pb-2 justify-between border-b border-gray-50">
+<div class="text-gray-900 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</div>
+<h2 class="text-gray-900 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Avis et Réputation</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-gray-900 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">ios_share</span>
+</button>
+</div>
+</header>
+<section class="p-4 pt-4">
+<div class="flex flex-wrap gap-x-8 gap-y-6 bg-gray-50 p-6 rounded-2xl border border-gray-100">
+<div class="flex flex-col gap-2">
+<p class="text-gray-900 text-5xl font-black leading-tight tracking-[-0.033em]">4.9</p>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">star_half</span>
+</div>
+<p class="text-gray-600 text-sm font-medium leading-normal mt-1">124 avis vérifiés</p>
+</div>
+<div class="grid min-w-[200px] max-w-[400px] flex-1 grid-cols-[20px_1fr_40px] items-center gap-y-3">
+<p class="text-gray-700 text-xs font-semibold">5</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200">
+<div class="rounded-full bg-primary" style="width: 85%;"></div>
+</div>
+<p class="text-gray-500 text-xs font-normal text-right">85%</p>
+<p class="text-gray-700 text-xs font-semibold">4</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200">
+<div class="rounded-full bg-primary" style="width: 10%;"></div>
+</div>
+<p class="text-gray-500 text-xs font-normal text-right">10%</p>
+<p class="text-gray-700 text-xs font-semibold">3</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200">
+<div class="rounded-full bg-primary" style="width: 3%;"></div>
+</div>
+<p class="text-gray-500 text-xs font-normal text-right">3%</p>
+<p class="text-gray-700 text-xs font-semibold">2</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200">
+<div class="rounded-full bg-primary" style="width: 2%;"></div>
+</div>
+<p class="text-gray-500 text-xs font-normal text-right">2%</p>
+<p class="text-gray-700 text-xs font-semibold">1</p>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200">
+<div class="rounded-full bg-primary" style="width: 0%;"></div>
+</div>
+<p class="text-gray-500 text-xs font-normal text-right">0%</p>
+</div>
+</div>
+</section>
+<h3 class="text-gray-900 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Badges de confiance</h3>
+<div class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar">
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/5 border border-primary/10 pl-3 pr-4">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<p class="text-primary text-sm font-semibold leading-normal">Identité Vérifiée</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-amber-50 border border-amber-200 pl-3 pr-4">
+<span class="material-symbols-outlined text-amber-600 text-[20px]">military_tech</span>
+<p class="text-amber-700 text-sm font-semibold leading-normal">Top Influenceur</p>
+</div>
+<div class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-emerald-50 border border-emerald-200 pl-3 pr-4">
+<span class="material-symbols-outlined text-emerald-600 text-[20px]">bolt</span>
+<p class="text-emerald-700 text-sm font-semibold leading-normal">100% Réponse</p>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 pb-2 pt-8">
+<h3 class="text-gray-900 text-lg font-bold leading-tight tracking-[-0.015em]">Avis récents</h3>
+<button class="text-primary text-sm font-bold">Voir tout</button>
+</div>
+<div class="flex gap-3 px-4 py-3 overflow-x-auto no-scrollbar">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-4">
+<p class="text-white text-xs font-bold leading-normal">Tous</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 px-4">
+<p class="text-gray-600 text-xs font-medium leading-normal">Mieux notés</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-100 px-4">
+<p class="text-gray-600 text-xs font-medium leading-normal">Avec photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex gap-3 items-center">
+<div class="size-10 rounded-full bg-gray-100 overflow-hidden border border-gray-50">
+<img alt="Collaborator" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-ifdVTN4DGGeUW3XfPZMtiMKUajBKHV0ImO_mzlA_yOsgjtOh8zTx_232Ae9GfR1DUCYzbEVdBmYsAmSPS7fjW92ppfOZYLpwufWLTmJGgywPrVXxVzbI9xsPoxd8hjU_f4BGCfUhH4J4G512KPzKJgpR8KPbcI4Dyz4HABO7kksfFfsvp3vT0B1d4VQdUaG5HWZ8KVejcxflCI8mp50ibeOqwk-ZOM_FCswH5pqTha7erBLIC8MHy7xtCv8sDdpdaFWE2ZHtl60"/>
+</div>
+<div>
+<p class="text-gray-900 text-sm font-bold">Nike France</p>
+<p class="text-gray-500 text-[10px] uppercase tracking-wider font-semibold">Campagne Air Max</p>
+</div>
+</div>
+<div class="flex">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">
+                    Excellente collaboration ! Le contenu produit était de très haute qualité et a parfaitement respecté notre charte graphique. On recommande à 100%.
+                </p>
+<div class="flex items-center justify-between mt-1">
+<span class="text-gray-400 text-[11px] font-medium">Il y a 2 jours</span>
+<div class="flex items-center gap-1.5 px-2 py-1 bg-green-50 rounded-lg">
+<span class="material-symbols-outlined text-green-600 text-[14px]">verified_user</span>
+<span class="text-green-700 text-[10px] font-bold uppercase">Collaboration Vérifiée</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex gap-3 items-center">
+<div class="size-10 rounded-full bg-gray-100 overflow-hidden border border-gray-50">
+<img alt="Collaborator" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA7h8TKLTAUhVYsBJWGwL7pJ-OT7mrMVklUlo3qvvdO6bvOzGzkzv86Q9fcgX-sw0YLuSfr4R6s7zt7f1liFm12IboJ7NVUV0I1GeLtTgiDbJeCX8XzZo9H_DvJ8sBYdnJvfeq2lyvbcrvzGZAcICVGv1_-NAIo2WxbPjOhgo9Q5K5OaU-TCRj-71uyw01YjX7UdsghfDeFkCl6fTPbiBm7TuS4klYTWaKag2fnYP1ZoiJJs96Zb5VbSmz196ZQ41A_FOSTTXHvfY"/>
+</div>
+<div>
+<p class="text-gray-900 text-sm font-bold">Maison de Beauté</p>
+<p class="text-gray-500 text-[10px] uppercase tracking-wider font-semibold">Placement Produit</p>
+</div>
+</div>
+<div class="flex">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-gray-200 text-sm">star</span>
+</div>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">
+                    Très professionnel et réactif. L'engagement sur les posts a dépassé nos attentes initiales. Petit délai sur les stories mais très bonne communication.
+                </p>
+<div class="flex items-center justify-between mt-1">
+<span class="text-gray-400 text-[11px] font-medium">Il y a 1 semaine</span>
+<div class="flex items-center gap-1.5 px-2 py-1 bg-green-50 rounded-lg">
+<span class="material-symbols-outlined text-green-600 text-[14px]">verified_user</span>
+<span class="text-green-700 text-[10px] font-bold uppercase">Collaboration Vérifiée</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex gap-3 items-center">
+<div class="size-10 rounded-full bg-gray-100 overflow-hidden border border-gray-50">
+<img alt="Collaborator" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgw_kQcOKbt72FboXXrBhQ41yR4WqxRX60yAogGa-Q8XYKOOOGUiaDAxnDa8P2qlcEhjrrGzLeRMnGZ4UGoZPyvJfG2bQ1XLES7_pafuACYg1IWMm4e1p2p0yy4v9pBL3R436EePbJRkiowVxBnZa5r-_1tvkWV6vAQwuUEgL-y9pu-rgFjAlmIbBN3Ws9vUfRwlZm-qv2CGoEMYejpEJ1Jkf692_mm2ngfzaCzKqEYiE5CMjz9q3on4kscoRoa3LzVGSAig_3P1k"/>
+</div>
+<div>
+<p class="text-gray-900 text-sm font-bold">Tech Horizon</p>
+<p class="text-gray-500 text-[10px] uppercase tracking-wider font-semibold">Sponsoring Vidéo</p>
+</div>
+</div>
+<div class="flex">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">
+                    Une collaboration fluide. La créativité est au rendez-vous. Merci !
+                </p>
+<div class="flex items-center justify-between mt-1">
+<span class="text-gray-400 text-[11px] font-medium">Le 12 Mai 2024</span>
+<div class="flex items-center gap-1.5 px-2 py-1 bg-green-50 rounded-lg">
+<span class="material-symbols-outlined text-green-600 text-[14px]">verified_user</span>
+<span class="text-green-700 text-[10px] font-bold uppercase">Collaboration Vérifiée</span>
+</div>
+</div>
+</div>
+</div>
+<div class="sticky bottom-6 flex justify-center w-full px-4 pointer-events-none mt-8 mb-4">
+<button class="pointer-events-auto flex h-14 w-full max-w-sm items-center justify-center gap-2 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">rate_review</span>
+                Déposer un avis
+            </button>
+</div>
+<div class="h-6"></div>
+</div>
+
+</body></html>

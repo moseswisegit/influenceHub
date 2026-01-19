@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>26. Disponibilité &amp; Planning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .ios-shadow {
+            box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 min-h-screen">
+<div class="max-w-[480px] mx-auto min-h-screen bg-background-light dark:bg-background-dark flex flex-col">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50">
+<div class="text-[#0d131b] dark:text-slate-100 flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined cursor-pointer">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Disponibilité &amp; Planning</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Enregistrer</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-10">
+<!-- Calendar Picker -->
+<div class="flex flex-wrap items-center justify-center p-4">
+<div class="flex min-w-full flex-col gap-0.5 bg-white dark:bg-background-dark/50 rounded-xl p-2 ios-shadow border border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-1 justify-between mb-2">
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<div class="text-[#0d131b] dark:text-slate-100 flex size-10 items-center justify-center">
+<span class="material-symbols-outlined">chevron_left</span>
+</div>
+</button>
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-bold leading-tight flex-1 text-center">Novembre 2024</p>
+<button class="hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<div class="text-[#0d131b] dark:text-slate-100 flex size-10 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-y-1">
+<!-- Day labels -->
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">L</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">M</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">M</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">J</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">V</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">S</p>
+<p class="text-slate-400 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-10 w-full items-center justify-center">D</p>
+<!-- Calendar Days Example -->
+<button class="h-12 w-full text-slate-400 text-sm font-medium leading-normal col-start-5">
+<div class="flex size-full items-center justify-center rounded-lg">1</div>
+</button>
+<button class="h-12 w-full text-slate-400 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">2</div>
+</button>
+<button class="h-12 w-full text-slate-400 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">3</div>
+</button>
+<!-- Busy Days (Grey style) -->
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">4</div>
+</button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">5</div>
+</button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">6</div>
+</button>
+<!-- Active Range -->
+<button class="h-12 w-full text-white bg-primary/20 text-sm font-medium leading-normal first:rounded-l-lg last:rounded-r-lg">
+<div class="flex size-full items-center justify-center rounded-lg bg-primary">7</div>
+</button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 bg-primary/20 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">8</div>
+</button>
+<button class="h-12 w-full text-white bg-primary/20 text-sm font-medium leading-normal last:rounded-r-lg">
+<div class="flex size-full items-center justify-center rounded-lg bg-primary">9</div>
+</button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal">
+<div class="flex size-full items-center justify-center rounded-lg">10</div>
+</button>
+<!-- Normal Days -->
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">11</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">12</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">13</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">14</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">15</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">16</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">17</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">18</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">19</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">20</div></button>
+<!-- More busy selection -->
+<button class="h-12 w-full text-slate-500 line-through text-sm font-medium leading-normal bg-slate-100 dark:bg-slate-800 rounded-lg"><div class="flex size-full items-center justify-center">21</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">22</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">23</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">24</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">25</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">26</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">27</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">28</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">29</div></button>
+<button class="h-12 w-full text-[#0d131b] dark:text-slate-100 text-sm font-medium leading-normal"><div class="flex size-full items-center justify-center rounded-lg">30</div></button>
+</div>
+</div>
+</div>
+<!-- Legend Section -->
+<div class="flex gap-4 px-4 pb-4">
+<div class="flex items-center gap-2">
+<div class="size-3 bg-primary rounded-full"></div>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Disponible</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-3 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Indisponible</span>
+</div>
+</div>
+<!-- SectionHeader: Paramètres -->
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Paramètres de disponibilité</h3>
+<!-- ListItem: Vacation Mode -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark/50 mx-4 rounded-xl ios-shadow border border-slate-200 dark:border-slate-800 px-4 min-h-[64px] justify-between mb-4">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">beach_access</span>
+</div>
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-semibold leading-normal flex-1 truncate">Mode Vacances</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-700 p-0.5 transition-all has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- SectionHeader: Charge de travail -->
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-2">Charge de travail</h3>
+<!-- TextField: Max Campaigns -->
+<div class="px-4 py-1">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl ios-shadow border border-slate-200 dark:border-slate-800 p-4">
+<label class="flex flex-col flex-1">
+<p class="text-[#0d131b] dark:text-slate-100 text-sm font-semibold leading-normal pb-3">Nombre maximum de campagnes par mois</p>
+<div class="relative w-full">
+<select class="form-select flex w-full min-w-0 flex-1 appearance-none rounded-lg text-[#0d131b] dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 h-12 px-4 text-base font-medium leading-normal">
+<option value="1">1 campagne</option>
+<option value="2">2 campagnes</option>
+<option selected="" value="3">3 campagnes</option>
+<option value="4">4 campagnes</option>
+<option value="5">5 campagnes</option>
+<option value="unlimited">Illimité</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</label>
+<p class="text-xs text-slate-500 mt-3 italic">Ce paramètre aide InfluenceHub à ne pas vous proposer trop de missions simultanément.</p>
+</div>
+</div>
+<!-- Extra info -->
+<div class="px-4 pt-6">
+<div class="bg-primary/5 rounded-xl p-4 border border-primary/10 flex gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">info</span>
+<p class="text-xs text-[#4c6c9a] dark:text-slate-400 leading-relaxed">
+                        Les marques verront vos dates d'indisponibilité lors de la phase de proposition. Garder votre planning à jour augmente votre score de fiabilité.
+                    </p>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Action (iOS style) -->
+<div class="p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pb-8">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform">
+                Mettre à jour mon planning
+            </button>
+</div>
+</div>
+</body></html>

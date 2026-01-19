@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Déconnexion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display">
+<!-- TopAppBar -->
+<nav class="flex items-center bg-white dark:bg-background-dark p-4 border-b border-gray-100 dark:border-gray-800 sticky top-0 z-10">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer text-[#0d131b] dark:text-white">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Déconnexion</h2>
+</nav>
+<main class="flex-1 flex flex-col max-w-md mx-auto w-full pb-10">
+<!-- Illustration/Icon -->
+<div class="flex justify-center pt-10 pb-4">
+<div class="w-24 h-24 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-5xl">logout</span>
+</div>
+</div>
+<!-- HeadlineText -->
+<div class="px-6">
+<h2 class="text-[#0d131b] dark:text-white tracking-tight text-[28px] font-bold leading-tight text-center pb-2 pt-5">Prêt à nous quitter ?</h2>
+</div>
+<!-- BodyText -->
+<div class="px-8">
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal pb-6 text-center">
+                Êtes-vous sûr de vouloir vous déconnecter de votre session InfluenceHub ? Vos données non sauvegardées pourraient être perdues.
+            </p>
+</div>
+<!-- SectionHeader -->
+<div class="px-6 pt-4">
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-tight pb-3">Résumé de votre session</h3>
+</div>
+<!-- Stats -->
+<div class="px-4">
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-2 rounded-xl p-5 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-xl">schedule</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium">Temps</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-tight text-2xl font-bold">45 min</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-5 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-xl">article</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium">Posts</p>
+</div>
+<p class="text-[#0d131b] dark:text-white tracking-tight text-2xl font-bold">3</p>
+</div>
+<div class="col-span-2 flex flex-col gap-2 rounded-xl p-5 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-xl">trending_up</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium">Impact Audience</p>
+</div>
+<div class="flex items-end justify-between">
+<p class="text-[#0d131b] dark:text-white tracking-tight text-2xl font-bold">+12 abonnés</p>
+<span class="text-green-500 text-sm font-bold flex items-center mb-1">
+<span class="material-symbols-outlined text-sm">arrow_upward</span> 4.2%
+                        </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons Container -->
+<div class="mt-auto px-6 py-10 flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">logout</span>
+                Se déconnecter
+            </button>
+<button class="w-full bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800 text-[#0d131b] dark:text-white font-semibold py-4 rounded-xl transition-all border border-gray-200 dark:border-gray-700">
+                Rester connecté
+            </button>
+</div>
+<!-- User Badge Footer -->
+<div class="flex items-center justify-center gap-3 px-6 pb-6">
+<img alt="User Profile" class="size-8 rounded-full object-cover grayscale" data-alt="Profile picture of the current user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq_SeDfFIbiXmCyvybAV_S6jhci3Ab0_OxtqKplXiYEpLqVaTQFZq8TtKlUaCzwG10JStUc6XvFSvueHrqkVZDP_4EMFYEp4cb3P3m61eCc4PTTKf4AG1xYvguoGUxQ7HTpWWU--Zm4Nme-etn9SM1CxQYrzjbWmiiLSXLhNrNOUq1wltWxjKmAqPeotgTbXNrrLW9Y5PYYbgmeheAXqEhzz9QWEjohhMAuM5nOsmEiSdJFLrGFp_FkKx6eF90ij2aKtHejS1f1Wo"/>
+<p class="text-gray-400 text-xs font-medium uppercase tracking-widest">Compte: @alex_influence</p>
+</div>
+</main>
+<!-- Bottom Indicator (iOS style) -->
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1.5 bg-gray-300 dark:bg-gray-700 rounded-full"></div>
+</div>
+</body></html>

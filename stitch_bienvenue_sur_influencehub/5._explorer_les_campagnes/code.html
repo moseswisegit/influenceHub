@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InfluenceHub - Explorer les Campagnes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 antialiased min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-background-dark min-h-screen flex flex-col shadow-xl">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-[#0d131b] dark:text-white flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Explorer les Campagnes</h2>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-2">
+<label class="flex flex-col min-w-40 h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-[#4c6c9a] dark:text-slate-400 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl" data-icon="MagnifyingGlass">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-[#0d131b] dark:text-white focus:outline-0 focus:ring-0 border-none bg-slate-100 dark:bg-slate-800 focus:border-none h-full placeholder:text-[#4c6c9a] dark:placeholder:text-slate-500 px-3 text-base font-normal leading-normal" placeholder="Rechercher une mission..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 p-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-4 shadow-sm">
+<span class="text-sm font-semibold">Toutes</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 text-[#0d131b] dark:text-slate-200 px-4">
+<span class="text-sm font-medium">Niche</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 text-[#0d131b] dark:text-slate-200 px-4">
+<span class="text-sm font-medium">Budget</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-800 text-[#0d131b] dark:text-slate-200 px-4">
+<span class="text-sm font-medium">Plateforme</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</header>
+<!-- Campaign Feed -->
+<main class="flex-1 px-4 py-2 space-y-4">
+<!-- Card 1 -->
+<div class="group relative flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-800 shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-pink-100 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-center bg-cover" data-alt="Modern logo for beauty brand Glow" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5vQo0Nakj39vIxD5GSxHhYs8-HB6kQDUt8s3sHdLALDXQOwrraVbpG8Wbn0V3KN1XvYDecbWMgd6sm3P9Ngh4JX94HJBEXsftCCrbg-BweDYbxKtkeX2mQ4QZpRDxLA97Bl86YLmQ4qaFV-IeYo9fOVPa7bXzZUPhQJwgMKxbzSUM6eIYvVU0dIDBrOSRKCsX5Bp_ZfI3yFXa6T-MjshN4jv4WShZT1yKQcydHGiCfeZy-n_UN7ahALxJUjmERaCm8ywIPtDjVGc");'></div>
+</div>
+<span class="text-primary text-xs font-bold uppercase tracking-wider">Beauté</span>
+</div>
+<h3 class="text-[#0d131b] dark:text-white text-lg font-extrabold leading-tight">Summer Collection Launch</h3>
+<div class="flex flex-col gap-0.5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">store</span> Glow Beauty
+                            </p>
+<p class="text-emerald-600 dark:text-emerald-400 text-base font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span> 500€
+                            </p>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-xl shadow-inner border border-slate-50 dark:border-slate-700" data-alt="Cosmetic products on a summer beach background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwuMZtf_gcTHfNqkdMxSnqvvNrdWH6nBjAub0UBeT61VZxQ1XEtSFIOHNhCdCE5YQEx_V5wY4Ug6U8MfPJ0ynZofHQKcSx0NKOhU_5wHNmUNqmCgUzVNUfTevl_DZD8T6cxsEq9q0M8p7gARoUf30K5zzZLorKUNL0HYKJmAt9Z5XKFGluUeg4MHFaNYUMT2F52fTyQ6_QLb1ogGrI54qJWQo4KPHDiSYz9YOTwAMEHwekbNm2bQ4GsxhYRVgbJuZ5LuqIAHt4BU8");'></div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-slate-50 dark:border-slate-800">
+<div class="flex gap-1">
+<span class="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<img alt="Instagram" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlTxkI5WYxfiFMTMHxnYcgudyZbnjPb_f08LGnNkXc74AbwbOHeEHzeU0-u37rEvLY828yxxm1brwJmi_ZWwu3tgLJaRHKZArwtGj6FluOus4PKBFJ7ZvDpHX_mc0PqeUlglGgZWDVgUm2SZMNZdp_njPx0ph4ANyAwI7_ZWU1_yVOkuTFDUljzGyRqa0ki9xtX5g2ev2AmZRANGEMEJ5G1B5B1N5As1GF3yADAU8nvTEbxo8U5uTxVmmgkTjW0rQmDAsPoAL5YHM"/>
+</span>
+<span class="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<img alt="TikTok" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmw3EObr00GOD2OmeRwxxv4JQtKSUd6D0zyJTktUZx-mNDgmTa3E2cwAOk-b1rtwtkaIC1Q26fgod4fgWyZmAdM3ARKUppyaedEr5ZlXKk9Xh04w5PLF2cUAvJmBR1hrJikF6lITiMbRwJbrNQldNuQblN-2KmZbDzBQj39VV-6EI73lyTlgcc-EyPAVo-66xV4I23gS_RTL6PzBqyC6UmKitLYUHl7rBE2PiA-keD4fpmRY0Ysd-o40EKR1C93L9DLJr1rhEl-8M"/>
+</span>
+</div>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-primary px-4 text-sm font-bold transition-colors hover:bg-primary hover:text-white">
+                        Voir la mission
+                    </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-800 shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-center bg-cover" data-alt="Tech brand minimalist logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDl6NDAuOj0qypqAhNHsZp6953Mslxni89c0FcC_nmytSJUPTBTfI6dUYiqGATtcdlEOrLWxS6mj5wvErafCqCUm3fZdFW8TfNJp5kgn-mjylJ6rGE-ZZzIQ1kG_JwBY60W0QEz25sF5RYfgy7SaQ0GuqkizuN_-kot7CPXZaAnT-wBzHLEtnJG6cVQ97R1vYrrkc0SAlUywewkjYCKYr5rKKvuJl_MpnI16abJma2soQSaRF1xH9E6LKi9ZXkyI_zDHOAI-G_O8RA");'></div>
+</div>
+<span class="text-primary text-xs font-bold uppercase tracking-wider text-blue-500">High-Tech</span>
+</div>
+<h3 class="text-[#0d131b] dark:text-white text-lg font-extrabold leading-tight">Tech Review: Pro X</h3>
+<div class="flex flex-col gap-0.5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">store</span> NextGen Tech
+                            </p>
+<p class="text-orange-600 dark:text-orange-400 text-base font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">featured_video</span> Produit offert
+                            </p>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-xl shadow-inner border border-slate-50 dark:border-slate-700" data-alt="Latest high-tech laptop and accessories" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBZoCXAPRZFmPidd9FfD6Xn-6z19Po6YGLvSmzX4eGeA3rHWanOR2VAAv_qLzsoUbaNi5WpAEqWdPuJatDDcjXZlMxRcyyiblKhH8REUm4AKz54n3G2suS0FRuFE5AHXxITmJdjOyvUVrAUwlRKPhcKK1Ff2S5pqlBLnuaT5Az7lX-LAmdpQhaHeyh0Ih_h2_jarhm1lDKpdQJJyDKpUDrjHzl9ZhSNmnfg7xwFp3w97LEFSoP_okVRfHFTAW57aWLWoPBvSqUQ10");'></div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-slate-50 dark:border-slate-800">
+<div class="flex gap-1">
+<span class="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<img alt="YouTube" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdlw6_XSF1hW3Crz6ZMbDi8ZsnhfRHXZjWGa8DxBh722Siwp8SuXFE7m54pci5to7yoHaFTeyYGsjaNPMRPIEBDVKZaQ6wrtGefu5tk-RKvPPurcFkqYHtl56eSbYCzfxK07r-fERj7DOSmKs3c17-Qf9754bDqb6EpOYHF1nHDh3Oyi9LOiRPqpIA1r4k3RPvmF8R8r8K9UPZxJZy4maJpzZTEXl-d-16Inbmc0uqGO0ckKU4Vxd3qYsyWn5Ky6rYTBn81UVqkls"/>
+</span>
+</div>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-primary px-4 text-sm font-bold transition-colors hover:bg-primary hover:text-white">
+                        Voir la mission
+                    </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900 p-4 border border-slate-100 dark:border-slate-800 shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-2 flex-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-center bg-cover" data-alt="Fitness brand logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfWVnyjzxVtMYLp3ke4izl9QdvmZ-EWWsm01WeGNwlr7wJ6z_JRMNHS5z_X7jxuIWKl5FZOT1aiwtx3rzC_0Y0Cwbg7OnDdEBiHoivwhpc2rrt53DGmbwIcrlinRJ_vL6c-kySyZqOdoUUVfWh0awzJ-UTrxtyuck48PhIkqlD_tBH3cfsSOrdjw6C0HOGA-tLNE0obVRHOh4ZWRL8o1Wq1tT93Eynokl7ttIcFpJdTIaY1II_B-6HURrcUU2FWnwY-saxSsOaaYo");'></div>
+</div>
+<span class="text-primary text-xs font-bold uppercase tracking-wider text-green-500">Fitness</span>
+</div>
+<h3 class="text-[#0d131b] dark:text-white text-lg font-extrabold leading-tight">Daily Workout Challenge</h3>
+<div class="flex flex-col gap-0.5">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">store</span> FitLife Co.
+                            </p>
+<p class="text-emerald-600 dark:text-emerald-400 text-base font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span> 1 200€
+                            </p>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-xl shadow-inner border border-slate-50 dark:border-slate-700" data-alt="Fitness athlete training in a gym" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeBpOU87Ea64j_yUI32ZCEupKgGjWezN8Nn_XOXuHRWsttKcKu-uhS0I_E-1QvEc1kn5vN7TiH0U4A0zaKqpF93hFblOTelTjUoszr4tnGCKiSqiPsxVIvaVEHXGeTWtWXan4bo5SBLo4jzjQQ-s9qqkrtBYOyrZDlcH7iGIVNfBUY05i55vWIKeZX33lkHSmwz-6ds8UhvodRk8gcMzHLgoriIt7k9KFl-iiA-f4IbqEKdmrXDCQ1iX4PpzwOJyto3h8Mslv9k2g");'></div>
+</div>
+<div class="flex items-center justify-between mt-2 pt-3 border-t border-slate-50 dark:border-slate-800">
+<div class="flex gap-1">
+<span class="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<img alt="Instagram" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOKJosE5pba03GB5iGxkqtXyi4wqsjCZ16Tyz_36Za-CkfeP4YbIKcxZQf8gx_RDHQgh7KFOWIvFLzlKYHze6o1_-dWgjm8CeKVnyXDhaZObYyZSZGKc3fkWaeqF-23p7oAvu4TxjAjW0BFfJSQTF_K8lYrj8sFtrZIGd9peskI5XiTFVvX8cGeTRfheWxvLTMlCQXSsZEZCCmbUbxRYyl1vP9pxNvC9yHG5SatfBH7ajQMcy7dSVceDIf9Vfy7kAoDGu3Cay4vz8"/>
+</span>
+</div>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-primary px-4 text-sm font-bold transition-colors hover:bg-primary hover:text-white">
+                        Voir la mission
+                    </button>
+</div>
+</div>
+<div class="h-20"></div> <!-- Spacer for TabBar -->
+</main>
+<!-- iOS Bottom Navigation Tab Bar -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 px-6 py-2 flex items-center justify-between pb-8 z-30">
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">home</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Accueil</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined font-variation-fill">explore</span>
+<span class="text-[10px] font-bold">Explorer</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center -mt-8 shadow-lg border-4 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-white">add</span>
+</div>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Postuler</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chat_bubble</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Messages</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">person</span>
+<span class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Profil</span>
+</div>
+</nav>
+</div>
+</body></html>

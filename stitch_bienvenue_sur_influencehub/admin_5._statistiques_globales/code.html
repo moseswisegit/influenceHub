@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Statistiques Globales - InfluenceHub Admin</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Statistiques</h2>
+        <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-[#0d131b] dark:text-white">
+                <span class="material-symbols-outlined text-[24px]">download</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Period Selector -->
+    <div class="px-4 pt-4">
+        <div class="flex gap-2 bg-white dark:bg-gray-800 rounded-xl p-1 border border-gray-100 dark:border-gray-700">
+            <button class="flex-1 py-2 rounded-lg bg-primary text-white text-sm font-bold">7 jours</button>
+            <button class="flex-1 py-2 rounded-lg text-gray-700 dark:text-gray-300 text-sm font-medium">30 jours</button>
+            <button class="flex-1 py-2 rounded-lg text-gray-700 dark:text-gray-300 text-sm font-medium">1 an</button>
+        </div>
+    </div>
+
+    <!-- Key Metrics -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Indicateurs Clés</h3>
+        <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <p class="text-xs text-gray-500 mb-1">Nouveaux utilisateurs</p>
+                <p class="text-2xl font-bold text-gray-900 dark:text-white">+1,234</p>
+                <p class="text-xs text-green-600 mt-1">+12% vs période précédente</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <p class="text-xs text-gray-500 mb-1">Campagnes créées</p>
+                <p class="text-2xl font-bold text-gray-900 dark:text-white">342</p>
+                <p class="text-xs text-green-600 mt-1">+8% vs période précédente</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <p class="text-xs text-gray-500 mb-1">Revenus plateforme</p>
+                <p class="text-2xl font-bold text-gray-900 dark:text-white">€45,230</p>
+                <p class="text-xs text-green-600 mt-1">+15% vs période précédente</p>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+                <p class="text-xs text-gray-500 mb-1">Taux de conversion</p>
+                <p class="text-2xl font-bold text-gray-900 dark:text-white">23.4%</p>
+                <p class="text-xs text-green-600 mt-1">+2.1% vs période précédente</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart Section -->
+    <div class="px-4 pt-4">
+        <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+            <h4 class="text-sm font-bold text-gray-900 dark:text-white mb-3">Évolution des utilisateurs</h4>
+            <div class="h-48 flex items-end justify-between gap-1">
+                <div class="flex-1 bg-primary rounded-t" style="height: 60%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 75%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 85%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 70%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 90%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 95%"></div>
+                <div class="flex-1 bg-primary rounded-t" style="height: 100%"></div>
+            </div>
+            <div class="flex justify-between mt-2 text-xs text-gray-500">
+                <span>Lun</span>
+                <span>Mar</span>
+                <span>Mer</span>
+                <span>Jeu</span>
+                <span>Ven</span>
+                <span>Sam</span>
+                <span>Dim</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Distribution -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Répartition</h3>
+        <div class="bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700 space-y-3">
+            <div>
+                <div class="flex justify-between mb-1">
+                    <span class="text-sm text-gray-700 dark:text-gray-300">Influenceurs</span>
+                    <span class="text-sm font-bold text-gray-900 dark:text-white">66%</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                    <div class="bg-pink-500 h-2 rounded-full" style="width: 66%"></div>
+                </div>
+            </div>
+            <div>
+                <div class="flex justify-between mb-1">
+                    <span class="text-sm text-gray-700 dark:text-gray-300">PME</span>
+                    <span class="text-sm font-bold text-gray-900 dark:text-white">31%</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                    <div class="bg-blue-500 h-2 rounded-full" style="width: 31%"></div>
+                </div>
+            </div>
+            <div>
+                <div class="flex justify-between mb-1">
+                    <span class="text-sm text-gray-700 dark:text-gray-300">Administrateurs</span>
+                    <span class="text-sm font-bold text-gray-900 dark:text-white">3%</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                    <div class="bg-yellow-500 h-2 rounded-full" style="width: 3%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">dashboard</span>
+            <span class="text-[10px] font-medium">Dashboard</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-primary">
+            <span class="material-symbols-outlined fill-1">bar_chart</span>
+            <span class="text-[10px] font-bold">Stats</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">shield</span>
+            <span class="text-[10px] font-medium">Modération</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">settings</span>
+            <span class="text-[10px] font-medium">Réglages</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

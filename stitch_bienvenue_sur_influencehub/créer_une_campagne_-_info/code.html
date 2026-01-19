@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Créer une Campagne - Thème Clair</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "surface": "#ffffff",
+                        "background": "#ffffff",
+                        "border-light": "#f1f1f1",
+                        "input-bg": "#f9fafb"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: white;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus {
+            @apply ring-4 ring-primary/10 border-primary outline-none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-gray-900 min-h-screen font-display">
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+<div class="flex items-center px-4 h-16 justify-between">
+<div class="flex items-center justify-center w-10 h-10 -ml-2 text-gray-400">
+<span class="material-symbols-outlined text-2xl">close</span>
+</div>
+<h2 class="text-gray-900 text-[17px] font-bold tracking-tight flex-1 text-center">Créer une Campagne</h2>
+<div class="flex w-10 items-center justify-end">
+<p class="text-primary text-[15px] font-semibold cursor-pointer">Aide</p>
+</div>
+</div>
+<div class="px-5 pb-4">
+<div class="flex justify-between items-center mb-2.5">
+<p class="text-gray-400 text-[11px] font-bold uppercase tracking-widest">Étape 1 sur 3</p>
+<p class="text-primary text-[11px] font-bold uppercase tracking-widest">33% Complété</p>
+</div>
+<div class="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500 ease-out" style="width: 33.33%;"></div>
+</div>
+</div>
+</header>
+<main class="pb-36 pt-4">
+<div class="px-5 mb-8">
+<h3 class="text-gray-900 text-2xl font-extrabold tracking-tight">Détails de la mission</h3>
+<p class="text-gray-500 text-[15px] mt-1.5 leading-relaxed">Définissez les bases de votre collaboration avec les micro-influenceurs.</p>
+</div>
+<div class="px-5 mb-6">
+<label class="block mb-2">
+<span class="text-gray-900 text-[14px] font-bold ml-1">Titre de la campagne</span>
+</label>
+<input class="w-full h-14 px-4 rounded-xl border-gray-200 bg-input-bg text-gray-900 placeholder:text-gray-400 text-base focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all duration-200" placeholder="ex: Lancement Collection Été 2024" type="text"/>
+</div>
+<div class="px-5 mb-8">
+<label class="block mb-2">
+<span class="text-gray-900 text-[14px] font-bold ml-1">Description</span>
+</label>
+<textarea class="w-full min-h-[160px] p-4 rounded-xl border-gray-200 bg-input-bg text-gray-900 placeholder:text-gray-400 text-base focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all duration-200 resize-none" placeholder="Décrivez brièvement la mission : ce que vous attendez, le ton de la marque, et les livrables clés..."></textarea>
+</div>
+<div class="px-5">
+<p class="text-gray-900 text-[14px] font-bold mb-4 ml-1">Objectif principal</p>
+<div class="space-y-3">
+<div class="relative flex items-center p-4 rounded-2xl border-2 border-primary bg-primary/5 group cursor-pointer">
+<div class="flex size-11 items-center justify-center rounded-xl bg-primary text-white shadow-lg shadow-primary/20 shrink-0">
+<span class="material-symbols-outlined text-[24px]">visibility</span>
+</div>
+<div class="ml-4 flex-1">
+<p class="text-gray-900 text-base font-bold">Notoriété</p>
+<p class="text-gray-500 text-xs mt-0.5">Faire découvrir votre marque à un maximum de personnes.</p>
+</div>
+<div class="ml-2 text-primary">
+<span class="material-symbols-outlined font-bold">check_circle</span>
+</div>
+</div>
+<div class="relative flex items-center p-4 rounded-2xl border border-gray-200 bg-white hover:border-gray-300 transition-colors cursor-pointer group">
+<div class="flex size-11 items-center justify-center rounded-xl bg-gray-50 text-gray-400 group-hover:bg-gray-100 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+</div>
+<div class="ml-4 flex-1">
+<p class="text-gray-900 text-base font-bold">Engagement</p>
+<p class="text-gray-500 text-xs mt-0.5">Générer des likes, des commentaires et des partages.</p>
+</div>
+</div>
+<div class="relative flex items-center p-4 rounded-2xl border border-gray-200 bg-white hover:border-gray-300 transition-colors cursor-pointer group">
+<div class="flex size-11 items-center justify-center rounded-xl bg-gray-50 text-gray-400 group-hover:bg-gray-100 transition-colors shrink-0">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</div>
+<div class="ml-4 flex-1">
+<p class="text-gray-900 text-base font-bold">Ventes</p>
+<p class="text-gray-500 text-xs mt-0.5">Convertir l'audience en clients directs.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-xl border-t border-gray-100 px-5 pt-4 pb-10">
+<button class="w-full h-14 bg-primary hover:bg-primary/95 active:scale-[0.98] text-white text-base font-bold rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-primary/20">
+        Suivant
+        <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</footer>
+
+</body></html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Portfolio Avancé - InfluenceHub</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+            <span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+        </div>
+        <h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Mon Portfolio</h2>
+        <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary text-white">
+                <span class="material-symbols-outlined text-[24px]">add</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Portfolio Stats -->
+    <div class="px-4 pt-4 flex gap-3">
+        <div class="flex-1 bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+            <p class="text-xs text-gray-500 mb-1">Projets</p>
+            <p class="text-2xl font-bold text-gray-900 dark:text-white">24</p>
+        </div>
+        <div class="flex-1 bg-white dark:bg-gray-800 rounded-xl p-4 border border-gray-100 dark:border-gray-700">
+            <p class="text-xs text-gray-500 mb-1">Vues</p>
+            <p class="text-2xl font-bold text-gray-900 dark:text-white">12.5K</p>
+        </div>
+    </div>
+
+    <!-- Portfolio Items -->
+    <div class="px-4 pt-4">
+        <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-700">
+                <div class="aspect-square bg-gradient-to-br from-blue-400 to-purple-500"></div>
+                <div class="p-3">
+                    <p class="text-xs font-bold text-gray-900 dark:text-white">Campagne Tech</p>
+                    <p class="text-[10px] text-gray-500">Instagram • 2.3K likes</p>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-700">
+                <div class="aspect-square bg-gradient-to-br from-pink-400 to-red-500"></div>
+                <div class="p-3">
+                    <p class="text-xs font-bold text-gray-900 dark:text-white">Beauty Review</p>
+                    <p class="text-[10px] text-gray-500">TikTok • 5.1K vues</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">dashboard</span>
+            <span class="text-[10px] font-medium">Dashboard</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">explore</span>
+            <span class="text-[10px] font-medium">Explorer</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">chat_bubble</span>
+            <span class="text-[10px] font-medium">Messages</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-primary">
+            <span class="material-symbols-outlined fill-1">person</span>
+            <span class="text-[10px] font-bold">Profil</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

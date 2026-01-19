@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestion de l'Équipe PME</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#0d131b] dark:text-slate-100">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto">
+<div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-[#0d131b] dark:text-slate-100">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Équipe</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-10 bg-transparent text-primary gap-2 text-base font-bold leading-normal">
+<span class="material-symbols-outlined">person_add</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-md mx-auto pb-20">
+<!-- SearchBar -->
+<div class="px-4 py-4">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-[#4c6c9a] flex border-none bg-white dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl" data-icon="search">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-[#0d131b] dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-white dark:bg-slate-800 h-full placeholder:text-[#4c6c9a] px-4 pl-2 text-base font-normal leading-normal" placeholder="Rechercher un membre" value=""/>
+</div>
+</label>
+</div>
+<!-- SectionHeader -->
+<div class="flex items-center justify-between px-4 pt-4 pb-2">
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em]">Membres de l'équipe (4)</h3>
+</div>
+<!-- Member List -->
+<div class="flex flex-col gap-px bg-slate-200 dark:bg-slate-800">
+<!-- ListItem: Admin -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[80px] py-3 justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-slate-100 dark:border-slate-700" data-alt="Photo de profil d'un homme souriant" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9CtjlvsDUgYOuf18a9yHz_7od4psEFIotvqrRyTihHgQJTwMgnAc_S3lZ0UYBhof74pBviPu4Kg_FajnNKq_bl2gCASYy4Tzk3ol2H6WlXPCgtVqzfIJxCwkWTheanUpk3ITBw7G7Gx0lPdj1dxPnEWURcdXxDMNZ9_zGp7b5YL4ZJQovcrQiPljYQcL3BGJ7n83qvyRJb3oexdMF4YyndhXmJ9KbYuufTYH1v4IoHOVMfWn84hzqKOz-K3tY6IyZ0bWSfsiXuks");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Jean Dupont</p>
+<p class="text-[#4c6c9a] text-xs font-normal leading-normal line-clamp-1">jean.dupont@pme-hub.com</p>
+<div class="mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-primary/10 text-primary uppercase tracking-wider">Administrateur</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<div class="flex size-8 items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- ListItem: Editor -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[80px] py-3 justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-slate-100 dark:border-slate-700" data-alt="Photo de profil d'une femme d'affaires" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgRK2EnscRto_Pr22AeVCHHy9C8xfG4xzcuq3Qj8K86LmNh36Tw2kU3WLY7sPlZYx_2YQQfJijcZorhR4TNy2zL5SFcKkcbG-Mlutdx2mwXxRMSUJleMGLOC2H1S2JnExbYsuVqf2bJn_CI5wyqnDN-WFp2iXXj7llYXN4VoTa_oEBkgiblBrF4A8_uh5R6TaFSgDqiPpuUF0mfzxjkzf-oAlPb0lxfIN7-DJeQD1Yej0b63dEN0XmB9RH8qWe6akLf1x7yoQVywA");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Marie Leroi</p>
+<p class="text-[#4c6c9a] text-xs font-normal leading-normal line-clamp-1">marie.leroi@pme-hub.com</p>
+<div class="mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 uppercase tracking-wider">Éditeur</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<div class="flex size-8 items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- ListItem: Editor -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[80px] py-3 justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border border-slate-100 dark:border-slate-700" data-alt="Photo de profil d'un jeune homme créatif" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQom8yMlAaNM2QtEAnV_Sa1KVpw46bTg3IMDoA5QZ_37OG-KQT8Jw9_0boMQfwJVjnsjFtU7wg-Hyp4CkUfSh3PvOSjPHTXinlvINzhyKDsAs3sTNBAZ97aXvc1GghTk0d_qJNawpJgjuhfW6IliKPgLBLUl7kRA65Phe3P3LtwPASfZaanrCnfJAdjYl_UnbPSvBZZuQ_cvvpo6BgbyoYpOyP9NofEaTLg360g-rSsC08y3XgL-GdCl0BVf8hfumTGMuB_voSNyw");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-bold leading-tight line-clamp-1">Thomas Bernard</p>
+<p class="text-[#4c6c9a] text-xs font-normal leading-normal line-clamp-1">thomas.b@pme-hub.com</p>
+<div class="mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 uppercase tracking-wider">Éditeur</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<div class="flex size-8 items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- ListItem: Pending Invite -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[80px] py-3 justify-between opacity-70">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center aspect-square rounded-full h-12 w-12 bg-slate-100 dark:bg-slate-800 text-slate-400">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-bold leading-tight line-clamp-1 italic">Invitation en attente</p>
+<p class="text-[#4c6c9a] text-xs font-normal leading-normal line-clamp-1">sophie.v@gmail.com</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="text-primary text-xs font-bold px-3 py-1 border border-primary/20 rounded-full">Renvoyer</button>
+</div>
+</div>
+</div>
+<!-- Invite New Member Floating/Section -->
+<div class="px-4 mt-8">
+<div class="bg-primary/5 dark:bg-primary/10 border-2 border-dashed border-primary/30 rounded-xl p-6 text-center">
+<div class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-2xl">add</span>
+</div>
+<h4 class="text-lg font-bold mb-1">Inviter un nouveau membre</h4>
+<p class="text-sm text-[#4c6c9a] mb-4">Ajoutez des collaborateurs pour gérer ensemble vos campagnes d'influence.</p>
+<button class="w-full bg-primary text-white font-bold py-3 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">outgoing_mail</span>
+                    Envoyer une invitation
+                </button>
+</div>
+</div>
+<!-- Role Information -->
+<div class="px-4 py-8">
+<h4 class="text-sm font-bold text-[#4c6c9a] uppercase tracking-widest mb-4">Aide sur les rôles</h4>
+<div class="space-y-4">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<div>
+<p class="text-sm font-bold">Administrateur</p>
+<p class="text-xs text-[#4c6c9a]">Accès complet, gestion de l'équipe et facturation.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-slate-400">edit_note</span>
+<div>
+<p class="text-sm font-bold">Éditeur</p>
+<p class="text-xs text-[#4c6c9a]">Peut créer des campagnes et gérer les influenceurs, mais pas l'équipe.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Navigation Tab Bar (iOS Style) -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 pb-safe">
+<div class="max-w-md mx-auto flex justify-around p-3">
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-[10px] font-medium">Campagnes</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">group</span>
+<span class="text-[10px] font-bold">Équipe</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-medium">Réglages</span>
+</div>
+</div>
+</nav>
+</body></html>

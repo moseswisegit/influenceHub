@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confidentialité &amp; Données - InfluenceHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-100 min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-[430px] mx-auto bg-white dark:bg-background-dark shadow-xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-100 dark:border-slate-800">
+<div class="text-[#0d131b] dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Confidentialité &amp; Données</h2>
+</div>
+<div class="flex flex-col gap-1 pb-8">
+<!-- SectionHeader: Visibilité -->
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Visibilité</h3>
+<!-- ListItem: Masquer profil -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50">
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal line-clamp-1">Masquer mon profil</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Empêche votre profil d'apparaître dans les recherches publiques.</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7ecf3] dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-[#136dec] transition-all duration-200">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- ListItem: Mode Privé -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50">
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal line-clamp-1">Navigation privée</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Ne pas notifier les utilisateurs quand vous visitez leur profil.</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7ecf3] dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-[#136dec] transition-all duration-200">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- SectionHeader: Partage de données -->
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-8">Partage de données</h3>
+<!-- ListItem: Partage avec les marques -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50">
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal line-clamp-1">Partage avec les marques</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Autorise le partage de vos statistiques d'engagement.</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7ecf3] dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-[#136dec] transition-all duration-200">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- ListItem: Analytics anonymes -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50">
+<div class="flex flex-col justify-center flex-1">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal line-clamp-1">Analyses d'utilisation</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Aidez-nous à améliorer l'app en envoyant des données d'usage anonymes.</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-[#e7ecf3] dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-[#136dec] transition-all duration-200">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- SectionHeader: Préférences Techniques -->
+<h3 class="text-[#0d131b] dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-8">Sécurité &amp; Technique</h3>
+<!-- ListItem: Cookie Preferences -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[64px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal">Préférences des cookies</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal">Gérer les traceurs et cookies publicitaires</p>
+</div>
+<div class="text-[#4c6c9a] dark:text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- ListItem: Download Data -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark px-4 min-h-[64px] py-2 justify-between border-b border-slate-50 dark:border-slate-800/50 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<div class="flex flex-col justify-center">
+<p class="text-[#0d131b] dark:text-slate-100 text-base font-medium leading-normal">Télécharger mes données</p>
+<p class="text-[#4c6c9a] dark:text-slate-400 text-sm font-normal">Recevoir une archive de vos informations (RGPD)</p>
+</div>
+<div class="text-[#4c6c9a] dark:text-slate-400">
+<span class="material-symbols-outlined">download</span>
+</div>
+</div>
+<!-- Destructive Action Section -->
+<div class="px-4 pt-10 pb-6">
+<button class="w-full py-4 text-red-500 font-semibold border border-red-100 dark:border-red-900/30 rounded-xl bg-red-50/50 dark:bg-red-900/10 hover:bg-red-100 dark:hover:bg-red-900/20 transition-colors">
+                    Supprimer mon compte et mes données
+                </button>
+<p class="mt-3 text-center text-[#4c6c9a] dark:text-slate-500 text-xs px-8">
+                    Cette action est irréversible. Toutes vos données seront définitivement effacées de nos serveurs sous 30 jours.
+                </p>
+</div>
+<!-- Footer Logo/Info -->
+<div class="flex flex-col items-center justify-center py-6">
+<div class="bg-primary/10 p-2 rounded-lg mb-2">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<p class="text-[#4c6c9a] dark:text-slate-500 text-xs font-medium">InfluenceHub Privacy Guard v2.4</p>
+</div>
+</div>
+</div>
+</body></html>

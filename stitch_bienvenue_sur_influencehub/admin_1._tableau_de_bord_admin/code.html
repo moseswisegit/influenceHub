@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html class="light" lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Tableau de Bord Administrateur - InfluenceHub</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col pb-24">
+    <!-- TopAppBar -->
+    <div class="sticky top-0 z-50 flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-100 dark:border-gray-800">
+        <div class="flex size-12 shrink-0 items-center">
+            <span class="material-symbols-outlined text-primary text-2xl">admin_panel_settings</span>
+        </div>
+        <div class="flex-1 px-2">
+            <p class="text-xs text-gray-500 dark:text-gray-400 font-medium">InfluenceHub Admin</p>
+            <h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight">Tableau de Bord</h2>
+        </div>
+        <div class="flex w-12 items-center justify-end">
+            <button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-[#0d131b] dark:text-white">
+                <span class="material-symbols-outlined text-[24px]">notifications</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Greeting Section -->
+    <div class="px-4 pt-6 pb-2">
+        <h1 class="text-2xl font-bold text-[#0d131b] dark:text-white">Bienvenue, Admin 👋</h1>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Vue d'ensemble de la plateforme</p>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="flex flex-wrap gap-4 p-4">
+        <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-xl">people</span>
+                <p class="text-gray-600 dark:text-gray-300 text-sm font-medium">Utilisateurs Totaux</p>
+            </div>
+            <p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">12,458</p>
+            <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-green-600" style="font-size: 16px;">trending_up</span>
+                <p class="text-green-600 text-xs font-bold">+8% ce mois</p>
+            </div>
+        </div>
+        <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-xl">campaign</span>
+                <p class="text-gray-600 dark:text-gray-300 text-sm font-medium">Campagnes Actives</p>
+            </div>
+            <p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">342</p>
+            <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-blue-600" style="font-size: 16px;">schedule</span>
+                <p class="text-blue-600 text-xs font-medium">24 en attente</p>
+            </div>
+        </div>
+        <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-xl">flag</span>
+                <p class="text-gray-600 dark:text-gray-300 text-sm font-medium">Signalements</p>
+            </div>
+            <p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">18</p>
+            <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-red-600" style="font-size: 16px;">warning</span>
+                <p class="text-red-600 text-xs font-bold">3 urgents</p>
+            </div>
+        </div>
+        <div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-gray-800 shadow-sm border border-gray-100 dark:border-gray-700">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-xl">payments</span>
+                <p class="text-gray-600 dark:text-gray-300 text-sm font-medium">Revenus Plateforme</p>
+            </div>
+            <p class="text-[#0d131b] dark:text-white tracking-light text-3xl font-bold leading-tight">€45,230</p>
+            <div class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-green-600" style="font-size: 16px;">trending_up</span>
+                <p class="text-green-600 text-xs font-bold">+15% ce mois</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="px-4 pt-4">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Actions Rapides</h3>
+        <div class="grid grid-cols-2 gap-3">
+            <button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm">
+                <span class="material-symbols-outlined text-primary text-3xl">person_add</span>
+                <span class="text-sm font-bold text-gray-900 dark:text-white">Nouvel Utilisateur</span>
+            </button>
+            <button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm">
+                <span class="material-symbols-outlined text-primary text-3xl">shield</span>
+                <span class="text-sm font-bold text-gray-900 dark:text-white">Modération</span>
+            </button>
+            <button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm">
+                <span class="material-symbols-outlined text-primary text-3xl">settings</span>
+                <span class="text-sm font-bold text-gray-900 dark:text-white">Configuration</span>
+            </button>
+            <button class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm">
+                <span class="material-symbols-outlined text-primary text-3xl">bar_chart</span>
+                <span class="text-sm font-bold text-gray-900 dark:text-white">Rapports</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="px-4 pt-6">
+        <h3 class="text-lg font-bold text-[#0d131b] dark:text-white mb-3">Activité Récente</h3>
+        <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-700 shadow-sm">
+            <div class="flex items-center gap-4 p-4 border-b border-gray-50 dark:border-gray-700">
+                <div class="size-10 rounded-full bg-primary/10 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-primary">person_add</span>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm font-bold text-gray-900 dark:text-white">Nouvel utilisateur inscrit</p>
+                    <p class="text-xs text-gray-500">Il y a 5 minutes</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 border-b border-gray-50 dark:border-gray-700">
+                <div class="size-10 rounded-full bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-yellow-600">flag</span>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm font-bold text-gray-900 dark:text-white">Nouveau signalement</p>
+                    <p class="text-xs text-gray-500">Il y a 12 minutes</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 p-4">
+                <div class="size-10 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-green-600">check_circle</span>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm font-bold text-gray-900 dark:text-white">Campagne approuvée</p>
+                    <p class="text-xs text-gray-500">Il y a 1 heure</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-6 py-3 pb-8 flex justify-between items-center z-[100]">
+        <button class="flex flex-col items-center gap-1 text-primary">
+            <span class="material-symbols-outlined fill-1">dashboard</span>
+            <span class="text-[10px] font-bold">Dashboard</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">people</span>
+            <span class="text-[10px] font-medium">Utilisateurs</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">shield</span>
+            <span class="text-[10px] font-medium">Modération</span>
+        </button>
+        <button class="flex flex-col items-center gap-1 text-gray-400 dark:text-gray-500">
+            <span class="material-symbols-outlined">settings</span>
+            <span class="text-[10px] font-medium">Réglages</span>
+        </button>
+    </nav>
+</div>
+</body>
+</html>

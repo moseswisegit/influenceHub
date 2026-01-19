@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-slate-50 min-h-screen">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-b border-slate-200 dark:border-slate-800">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">À Propos</h2>
+</div>
+<div class="max-w-md mx-auto">
+<!-- HeaderImage / Hero -->
+<div class="@container">
+<div class="px-4 py-4">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden rounded-xl min-h-[240px] shadow-lg" data-alt="Modern office space with creative professionals collaborating" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.2) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAm6hMzOsLA_axgZkKRVD4J49EQANx34TavuzXCPLY3sMSglfo0WuLhdkvrvtdis3HMmAswIvTl75L_z1KA4ZbHLLubNH3CBw088D_jYkyiJBb2a6-Z12MgjtU5jZHpze29VGGmFsjdVUgXCdfG1yWxINh0hCGXCdTpnS8yawWmQgf0mouE1WYMKOqk_SHENbE2R1HuIOLZBX_Vx0JPrkctmFkZQXP1epow6LniY7QPF6rb9hEOlu8gBNk428vSTofRMht5JSEcy7w");'>
+<div class="p-6">
+<p class="text-white text-3xl font-extrabold leading-tight tracking-tight">Propulser l'influence avec intégrité</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Mission -->
+<div class="px-4 pt-6 pb-2">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-2">Notre Mission</h2>
+<p class="text-xl font-semibold leading-snug dark:text-slate-100">
+                Chez InfluenceHub, nous connectons les marques et les créateurs à travers des relations basées sur la confiance et l'innovation technologique.
+            </p>
+</div>
+<div class="px-4 pb-6 border-b border-slate-200 dark:border-slate-800">
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                Nous croyons que le marketing d'influence doit être transparent, mesurable et surtout humain. Notre plateforme facilite la collaboration pour créer des campagnes qui résonnent vraiment.
+            </p>
+</div>
+<!-- Section: Valeurs -->
+<div class="px-4 pt-8">
+<h2 class="text-[#0d131b] dark:text-white text-[22px] font-bold leading-tight tracking-tight mb-6">Nos Valeurs</h2>
+<div class="space-y-6">
+<!-- Valeur 1 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 size-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">visibility</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1">Transparence</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Des données réelles et des résultats vérifiables pour chaque partenariat.</p>
+</div>
+</div>
+<!-- Valeur 2 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 size-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1">Authenticité</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Nous privilégions les connexions réelles plutôt que les simples chiffres.</p>
+</div>
+</div>
+<!-- Valeur 3 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 size-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">trending_up</span>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-1">Croissance</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Accélérer le développement des marques et des créateurs ensemble.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Team -->
+<div class="px-4 pt-10 pb-4">
+<h2 class="text-[#0d131b] dark:text-white text-[22px] font-bold leading-tight tracking-tight mb-6">L'Équipe</h2>
+<div class="grid grid-cols-1 gap-6">
+<!-- Member 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="size-20 rounded-full overflow-hidden flex-shrink-0">
+<img alt="CEO" class="size-full object-cover" data-alt="Portrait of Sarah, the CEO of InfluenceHub" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmX0MdtPHLbVU7hXZCEinbbH8QioG37OE1vcBTQLcPjaay71-MqaJSJWht6QZHcqLJSWXI7WF3eTXCz9Q-jPcN1Nfl66wpZUQ--RpOOz-ENC-Vf4-vJl7hxKwwY-SRWv1KPIqhCztYc9RA7hM7MpdOkPruePG-qLahNhwpayXctBiwV6u6Zy5C2royIpaXsyW1kSA-bdUHuHB1nuFPqIljG0nXG1nQsVncJYA27jQG66_ccfF7zM8a3k2oQvUrF3PmEWV0-Sklz_o"/>
+</div>
+<div>
+<h4 class="font-bold text-lg">Sarah Martin</h4>
+<p class="text-primary text-sm font-semibold mb-1">Fondatrice &amp; CEO</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs italic">Expertise en stratégie digitale depuis 10 ans.</p>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="size-20 rounded-full overflow-hidden flex-shrink-0">
+<img alt="Community Manager" class="size-full object-cover" data-alt="Portrait of Marc, Head of Community" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAGEwnLxbJkONZBRAxz58R_J7sJsknRjTLHXpFoSffrkrkW2ZrEay_B0zanZVD-j3o-ll0Wt6DR3KJlhEF3zEnyD_ivi03Cr6bQ6DaLeXXGsejB8awiZkz-PZkrk8a_2iQpnsb5XRg6tuAuRHaLOH60KXoJT5EfffqxgkuD6A6n0XMb2gJAOxHVVUU9KsKHSC1CiGDaJh3J8f_D2mKYDet89thejRiy_31M__h-fD34LkEXlzBXqP9SDUZOPWNR0eGkUqfY4nc7qU"/>
+</div>
+<div>
+<h4 class="font-bold text-lg">Marc Dubois</h4>
+<p class="text-primary text-sm font-semibold mb-1">Head of Community</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs italic">Dédié à l'épanouissement de nos créateurs.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Contact & Social -->
+<div class="px-4 py-10 mt-6 bg-slate-100 dark:bg-slate-900/50 rounded-t-[2rem]">
+<h2 class="text-center font-bold text-xl mb-6">Restons Connectés</h2>
+<div class="flex justify-center gap-6 mb-8">
+<div class="size-12 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-primary shadow-sm cursor-pointer hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div class="size-12 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-primary shadow-sm cursor-pointer hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">alternate_email</span>
+</div>
+<div class="size-12 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center text-primary shadow-sm cursor-pointer hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">share</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2 mb-4">
+<span class="material-symbols-outlined">mail</span>
+                Nous Contacter
+            </button>
+<p class="text-center text-slate-500 text-sm mt-4 pb-8">
+                InfluenceHub © 2024. Tous droits réservés.
+            </p>
+</div>
+</div>
+<!-- Navigation Spacer for iOS -->
+<div class="h-8 bg-slate-100 dark:bg-slate-900/50"></div>
+</body></html>
